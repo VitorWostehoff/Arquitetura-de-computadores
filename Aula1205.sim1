@@ -1,0 +1,707 @@
+<circuit version="1.1.0-SR1" rev="2005" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" >
+
+<item itemtype="Clock" CircId="Clock-2" mainComp="false" Show_id="false" Show_Val="false" Pos="-292,-212" rotation="0" hflip="1" vflip="1" label="Clock-2" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Voltage="5 V" Freq="50 Hz" Always_On="true" />
+
+<item itemtype="Led" CircId="Led-4" mainComp="false" Show_id="false" Show_Val="false" Pos="-172,-212" rotation="0" hflip="1" vflip="1" label="Led-4" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" Grounded="false" Threshold="2.4 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Resistor" CircId="Resistor-5" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-220,-212" rotation="0" hflip="1" vflip="1" label="Resistor-5" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="100 Ω" />
+
+<item itemtype="Ground" CircId="Ground-6" mainComp="false" Show_id="false" Show_Val="false" Pos="-144,-164" rotation="0" hflip="1" vflip="1" label="Ground-6" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Oscope" CircId="Oscope-7" mainComp="false" Show_id="false" Show_Val="false" Pos="-28,-84" rotation="0" hflip="1" vflip="1" label="Oscope-7" idLabPos="-90,-100" labelrot="0" valLabPos="-16,20" valLabRot="0" Basic_X="135 _px" Basic_Y="135 _px" BufferSize="600000" connectGnd="true" InputImped="10 MΩ" TimDiv="1000000000" TimPos="0,0,0,0," VolDiv="1,1,1,1," Tunnels=",,,," Trigger="4" Filter="0.1 V" AutoSC="4" Tracks="1" HideCh="false,false,false,false," VolPos="0,0,0,0," />
+
+<item itemtype="Or Gate" CircId="Or Gate-9" mainComp="false" Show_id="false" Show_Val="false" Pos="-200,88" rotation="0" hflip="1" vflip="1" label="Or Gate-9" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Num_Inputs="2 _Inputs" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="true" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Or Gate" CircId="Or Gate-10" mainComp="false" Show_id="false" Show_Val="false" Pos="-200,156" rotation="0" hflip="1" vflip="1" label="Or Gate-10" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Num_Inputs="2 _Inputs" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="true" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Led" CircId="Led-11" mainComp="false" Show_id="false" Show_Val="false" Pos="-64,88" rotation="0" hflip="1" vflip="1" label="Led-11" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" Grounded="false" Threshold="2.4 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Ground" CircId="Ground-13" mainComp="false" Show_id="false" Show_Val="false" Pos="-36,160" rotation="0" hflip="1" vflip="1" label="Ground-13" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Resistor" CircId="Resistor-14" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-116,88" rotation="0" hflip="1" vflip="1" label="Resistor-14" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="100 Ω" />
+
+<item itemtype="Clock" CircId="Clock-16" mainComp="false" Show_id="false" Show_Val="false" Pos="-272,84" rotation="0" hflip="1" vflip="1" label="Clock-16" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Voltage="5 V" Freq="1 kHz" Always_On="false" />
+
+<item itemtype="Clock" CircId="Clock-17" mainComp="false" Show_id="false" Show_Val="false" Pos="-276,160" rotation="0" hflip="1" vflip="1" label="Clock-17" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Voltage="5 V" Freq="1 kHz" Always_On="false" />
+
+<item itemtype="Led" CircId="Led-21" mainComp="false" Show_id="false" Show_Val="false" Pos="-84,156" rotation="0" hflip="1" vflip="1" label="Led-21" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" Grounded="false" Threshold="2.4 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Resistor" CircId="Resistor-22" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-136,156" rotation="0" hflip="1" vflip="1" label="Resistor-22" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="100 Ω" />
+
+<item itemtype="Ground" CircId="Ground-23" mainComp="false" Show_id="false" Show_Val="false" Pos="-56,228" rotation="0" hflip="1" vflip="1" label="Ground-23" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="TextComponent" CircId="TextComponent-25" mainComp="false" Show_id="false" Show_Val="false" Pos="-336,176" rotation="0" hflip="1" vflip="1" label="TextComponent-25" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="R" />
+
+<item itemtype="TextComponent" CircId="TextComponent-26" mainComp="false" Show_id="false" Show_Val="false" Pos="-332,48" rotation="0" hflip="1" vflip="1" label="TextComponent-26" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="S" />
+
+<item itemtype="TextComponent" CircId="TextComponent-27" mainComp="false" Show_id="false" Show_Val="false" Pos="-88,48" rotation="0" hflip="1" vflip="1" label="TextComponent-27" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="Olhe aqui!" />
+
+<item itemtype="TextComponent" CircId="TextComponent-28" mainComp="false" Show_id="false" Show_Val="false" Pos="-68,112" rotation="0" hflip="1" vflip="1" label="TextComponent-28" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="q" />
+
+<item itemtype="TextComponent" CircId="TextComponent-29" mainComp="false" Show_id="false" Show_Val="false" Pos="-88,176" rotation="0" hflip="1" vflip="1" label="TextComponent-29" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="_&#xa;q" />
+
+<item itemtype="TextComponent" CircId="TextComponent-30" mainComp="false" Show_id="false" Show_Val="false" Pos="-224,-28" rotation="0" hflip="1" vflip="1" label="TextComponent-30" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="R | S | LED&#xa;0 | 0 | q&#xa;1 | 0 | 0&#xa;0 | 1 | 1&#xa;1 | 1 | ?" />
+
+<item itemtype="TextComponent" CircId="TextComponent-38" mainComp="false" Show_id="false" Show_Val="false" Pos="-84,316" rotation="0" hflip="1" vflip="1" label="TextComponent-38" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="Olhe aqui!" />
+
+<item itemtype="TextComponent" CircId="TextComponent-39" mainComp="false" Show_id="false" Show_Val="false" Pos="-228,212" rotation="0" hflip="1" vflip="1" label="TextComponent-39" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="R | S | LED&#xa;0 | 0 | q&#xa;1 | 0 | 0&#xa;0 | 1 | 1&#xa;1 | 1 | ?" />
+
+<item itemtype="TextComponent" CircId="TextComponent-48" mainComp="false" Show_id="false" Show_Val="false" Pos="-324,408" rotation="0" hflip="1" vflip="1" label="TextComponent-48" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="R" />
+
+<item itemtype="TextComponent" CircId="TextComponent-41" mainComp="false" Show_id="false" Show_Val="false" Pos="-320,308" rotation="0" hflip="1" vflip="1" label="TextComponent-41" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="S" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-53" mainComp="false" Show_id="false" Show_Val="false" Pos="-264,344" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-53" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="false" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-54" mainComp="false" Show_id="false" Show_Val="false" Pos="-264,400" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-54" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="false" />
+
+<item itemtype="FlipFlopRS" CircId="FlipFlopRS-55" mainComp="false" Show_id="false" Show_Val="false" Pos="-188,372" rotation="0" hflip="1" vflip="1" label="FlipFlopRS-55" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Reset_Inverted="false" Clock_Inverted="false" Trigger="None" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" pd_n="1 _Gates" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Resistor" CircId="Resistor-57" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-116,360" rotation="0" hflip="1" vflip="1" label="Resistor-57" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Resistor" CircId="Resistor-58" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-116,392" rotation="0" hflip="1" vflip="1" label="Resistor-58" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Led" CircId="Led-59" mainComp="false" Show_id="false" Show_Val="false" Pos="-60,360" rotation="0" hflip="1" vflip="1" label="Led-59" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" Grounded="false" Threshold="2.4 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Led" CircId="Led-60" mainComp="false" Show_id="false" Show_Val="false" Pos="-60,392" rotation="0" hflip="1" vflip="1" label="Led-60" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" Grounded="false" Threshold="2.4 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Ground" CircId="Ground-61" mainComp="false" Show_id="false" Show_Val="false" Pos="-36,432" rotation="0" hflip="1" vflip="1" label="Ground-61" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Ground" CircId="Ground-63" mainComp="false" Show_id="false" Show_Val="false" Pos="-20,432" rotation="0" hflip="1" vflip="1" label="Ground-63" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Resistor" CircId="Resistor-64" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-96,544" rotation="0" hflip="1" vflip="1" label="Resistor-64" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="TextComponent" CircId="TextComponent-65" mainComp="false" Show_id="false" Show_Val="false" Pos="-308,476" rotation="0" hflip="1" vflip="1" label="TextComponent-65" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="S" />
+
+<item itemtype="FlipFlopRS" CircId="FlipFlopRS-67" mainComp="false" Show_id="false" Show_Val="false" Pos="-168,552" rotation="0" hflip="1" vflip="1" label="FlipFlopRS-67" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Reset_Inverted="false" Clock_Inverted="false" Trigger="None" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" pd_n="1 _Gates" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="TextComponent" CircId="TextComponent-68" mainComp="false" Show_id="false" Show_Val="false" Pos="-312,612" rotation="0" hflip="1" vflip="1" label="TextComponent-68" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="R" />
+
+<item itemtype="TextComponent" CircId="TextComponent-69" mainComp="false" Show_id="false" Show_Val="false" Pos="-64,500" rotation="0" hflip="1" vflip="1" label="TextComponent-69" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="Olhe aqui!" />
+
+<item itemtype="Ground" CircId="Ground-74" mainComp="false" Show_id="false" Show_Val="false" Pos="0,620" rotation="0" hflip="1" vflip="1" label="Ground-74" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Led" CircId="Led-75" mainComp="false" Show_id="false" Show_Val="false" Pos="-40,544" rotation="0" hflip="1" vflip="1" label="Led-75" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" Grounded="false" Threshold="2.4 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="And Gate" CircId="And Gate-76" mainComp="false" Show_id="false" Show_Val="false" Pos="-240,536" rotation="0" hflip="1" vflip="1" label="And Gate-76" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Num_Inputs="2" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="And Gate" CircId="And Gate-77" mainComp="false" Show_id="false" Show_Val="false" Pos="-240,572" rotation="0" hflip="1" vflip="1" label="And Gate-77" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Num_Inputs="2" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Clock" CircId="Clock-78" mainComp="false" Show_id="false" Show_Val="false" Pos="-344,552" rotation="0" hflip="1" vflip="1" label="Clock-78" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Voltage="5 V" Freq="1 Hz" Always_On="false" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-80" mainComp="false" Show_id="false" Show_Val="false" Pos="-304,516" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-80" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="false" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-81" mainComp="false" Show_id="false" Show_Val="false" Pos="-304,592" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-81" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="false" />
+
+<item itemtype="TextComponent" CircId="TextComponent-83" mainComp="false" Show_id="false" Show_Val="false" Pos="-68,724" rotation="0" hflip="1" vflip="1" label="TextComponent-83" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="Olhe aqui!" />
+
+<item itemtype="And Gate" CircId="And Gate-84" mainComp="false" Show_id="false" Show_Val="false" Pos="-244,796" rotation="0" hflip="1" vflip="1" label="And Gate-84" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Num_Inputs="2" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Led" CircId="Led-87" mainComp="false" Show_id="false" Show_Val="false" Pos="-44,768" rotation="0" hflip="1" vflip="1" label="Led-87" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" Grounded="false" Threshold="2.4 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="FlipFlopRS" CircId="FlipFlopRS-88" mainComp="false" Show_id="false" Show_Val="false" Pos="-172,776" rotation="0" hflip="1" vflip="1" label="FlipFlopRS-88" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Reset_Inverted="false" Clock_Inverted="false" Trigger="None" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" pd_n="1 _Gates" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-90" mainComp="false" Show_id="false" Show_Val="false" Pos="-308,816" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-90" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="false" />
+
+<item itemtype="And Gate" CircId="And Gate-91" mainComp="false" Show_id="false" Show_Val="false" Pos="-244,760" rotation="0" hflip="1" vflip="1" label="And Gate-91" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Num_Inputs="2" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-92" mainComp="false" Show_id="false" Show_Val="false" Pos="-308,740" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-92" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="false" />
+
+<item itemtype="Resistor" CircId="Resistor-93" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-100,768" rotation="0" hflip="1" vflip="1" label="Resistor-93" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Ground" CircId="Ground-95" mainComp="false" Show_id="false" Show_Val="false" Pos="-4,844" rotation="0" hflip="1" vflip="1" label="Ground-95" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-96" mainComp="false" Show_id="false" Show_Val="false" Pos="-340,776" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-96" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="false" />
+
+<item itemtype="FlipFlopRS" CircId="FlipFlopRS-98" mainComp="false" Show_id="false" Show_Val="false" Pos="-68,1024" rotation="0" hflip="1" vflip="1" label="FlipFlopRS-98" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Reset_Inverted="true" Clock_Inverted="false" Trigger="Clock" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" pd_n="1 _Gates" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-101" mainComp="false" Show_id="false" Show_Val="false" Pos="-188,1064" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-101" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="false" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-102" mainComp="false" Show_id="false" Show_Val="false" Pos="-188,988" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-102" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="false" />
+
+<item itemtype="Clock" CircId="Clock-105" mainComp="false" Show_id="false" Show_Val="false" Pos="-156,1024" rotation="0" hflip="1" vflip="1" label="Clock-105" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Out="false" Running="false" Voltage="5 V" Freq="1 kHz" Always_On="false" />
+
+<item itemtype="TextComponent" CircId="TextComponent-106" mainComp="false" Show_id="false" Show_Val="false" Pos="36,972" rotation="0" hflip="1" vflip="1" label="TextComponent-106" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="Olhe aqui!" />
+
+<item itemtype="Resistor" CircId="Resistor-107" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="4,1016" rotation="0" hflip="1" vflip="1" label="Resistor-107" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Ground" CircId="Ground-108" mainComp="false" Show_id="false" Show_Val="false" Pos="100,1092" rotation="0" hflip="1" vflip="1" label="Ground-108" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Led" CircId="Led-109" mainComp="false" Show_id="false" Show_Val="false" Pos="60,1016" rotation="0" hflip="1" vflip="1" label="Led-109" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" Grounded="false" Threshold="2.4 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="TextComponent" CircId="TextComponent-110" mainComp="false" Show_id="false" Show_Val="false" Pos="-68,416" rotation="0" hflip="1" vflip="1" label="TextComponent-110" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="_&#xa;q" />
+
+<item itemtype="TextComponent" CircId="TextComponent-113" mainComp="false" Show_id="false" Show_Val="false" Pos="52,1052" rotation="0" hflip="1" vflip="1" label="TextComponent-113" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="_&#xa;q" />
+
+<item itemtype="TextComponent" CircId="TextComponent-94" mainComp="false" Show_id="false" Show_Val="false" Pos="-316,836" rotation="0" hflip="1" vflip="1" label="TextComponent-94" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="R" />
+
+<item itemtype="TextComponent" CircId="TextComponent-85" mainComp="false" Show_id="false" Show_Val="false" Pos="-312,700" rotation="0" hflip="1" vflip="1" label="TextComponent-85" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="S" />
+
+<item itemtype="TextComponent" CircId="TextComponent-114" mainComp="false" Show_id="false" Show_Val="false" Pos="-236,948" rotation="0" hflip="1" vflip="1" label="TextComponent-114" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="S" />
+
+<item itemtype="TextComponent" CircId="TextComponent-115" mainComp="false" Show_id="false" Show_Val="false" Pos="-240,1084" rotation="0" hflip="1" vflip="1" label="TextComponent-115" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="R" />
+
+<item itemtype="TextComponent" CircId="TextComponent-116" mainComp="false" Show_id="false" Show_Val="false" Pos="-636,952" rotation="0" hflip="1" vflip="1" label="TextComponent-116" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="S" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-117" mainComp="false" Show_id="false" Show_Val="false" Pos="-588,1068" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-117" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="false" />
+
+<item itemtype="Ground" CircId="Ground-118" mainComp="false" Show_id="false" Show_Val="false" Pos="-300,1096" rotation="0" hflip="1" vflip="1" label="Ground-118" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-119" mainComp="false" Show_id="false" Show_Val="false" Pos="-588,992" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-119" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="false" />
+
+<item itemtype="FlipFlopRS" CircId="FlipFlopRS-120" mainComp="false" Show_id="false" Show_Val="false" Pos="-468,1028" rotation="0" hflip="1" vflip="1" label="FlipFlopRS-120" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Reset_Inverted="true" Clock_Inverted="false" Trigger="Clock" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" pd_n="1 _Gates" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Resistor" CircId="Resistor-121" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-396,1020" rotation="0" hflip="1" vflip="1" label="Resistor-121" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Clock" CircId="Clock-123" mainComp="false" Show_id="false" Show_Val="false" Pos="-556,1028" rotation="0" hflip="1" vflip="1" label="Clock-123" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Voltage="5 V" Freq="1 kHz" Always_On="false" />
+
+<item itemtype="Led" CircId="Led-124" mainComp="false" Show_id="false" Show_Val="false" Pos="-340,1020" rotation="0" hflip="1" vflip="1" label="Led-124" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" Grounded="false" Threshold="2.4 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="TextComponent" CircId="TextComponent-125" mainComp="false" Show_id="false" Show_Val="false" Pos="-640,1088" rotation="0" hflip="1" vflip="1" label="TextComponent-125" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="R" />
+
+<item itemtype="TextComponent" CircId="TextComponent-126" mainComp="false" Show_id="false" Show_Val="false" Pos="-364,976" rotation="0" hflip="1" vflip="1" label="TextComponent-126" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="Olhe aqui!" />
+
+<item itemtype="Ground" CircId="Ground-127" mainComp="false" Show_id="false" Show_Val="false" Pos="-300,1200" rotation="0" hflip="1" vflip="1" label="Ground-127" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Led" CircId="Led-128" mainComp="false" Show_id="false" Show_Val="false" Pos="-340,1124" rotation="0" hflip="1" vflip="1" label="Led-128" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" Grounded="false" Threshold="2.4 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Resistor" CircId="Resistor-129" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-396,1124" rotation="0" hflip="1" vflip="1" label="Resistor-129" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="TextComponent" CircId="TextComponent-130" mainComp="false" Show_id="false" Show_Val="false" Pos="176,976" rotation="0" hflip="1" vflip="1" label="TextComponent-130" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="S" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-131" mainComp="false" Show_id="false" Show_Val="false" Pos="224,1092" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-131" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="false" />
+
+<item itemtype="Ground" CircId="Ground-132" mainComp="false" Show_id="false" Show_Val="false" Pos="512,1120" rotation="0" hflip="1" vflip="1" label="Ground-132" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-133" mainComp="false" Show_id="false" Show_Val="false" Pos="224,1016" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-133" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="false" />
+
+<item itemtype="FlipFlopRS" CircId="FlipFlopRS-134" mainComp="false" Show_id="false" Show_Val="false" Pos="344,1052" rotation="0" hflip="1" vflip="1" label="FlipFlopRS-134" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Reset_Inverted="true" Clock_Inverted="false" Trigger="Clock" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" pd_n="1 _Gates" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Resistor" CircId="Resistor-135" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="416,1044" rotation="0" hflip="1" vflip="1" label="Resistor-135" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="TextComponent" CircId="TextComponent-136" mainComp="false" Show_id="false" Show_Val="false" Pos="464,1080" rotation="0" hflip="1" vflip="1" label="TextComponent-136" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="_&#xa;q" />
+
+<item itemtype="Clock" CircId="Clock-137" mainComp="false" Show_id="false" Show_Val="false" Pos="256,1052" rotation="0" hflip="1" vflip="1" label="Clock-137" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Out="false" Running="false" Voltage="5 V" Freq="1 kHz" Always_On="false" />
+
+<item itemtype="Led" CircId="Led-138" mainComp="false" Show_id="false" Show_Val="false" Pos="472,1044" rotation="0" hflip="1" vflip="1" label="Led-138" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" Grounded="false" Threshold="2.4 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="TextComponent" CircId="TextComponent-139" mainComp="false" Show_id="false" Show_Val="false" Pos="172,1112" rotation="0" hflip="1" vflip="1" label="TextComponent-139" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="R" />
+
+<item itemtype="TextComponent" CircId="TextComponent-140" mainComp="false" Show_id="false" Show_Val="false" Pos="448,1000" rotation="0" hflip="1" vflip="1" label="TextComponent-140" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="Olhe aqui!" />
+
+<item itemtype="Ground" CircId="Ground-141" mainComp="false" Show_id="false" Show_Val="false" Pos="532,896" rotation="0" hflip="1" vflip="1" label="Ground-141" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-142" mainComp="false" Show_id="false" Show_Val="false" Pos="228,868" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-142" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="false" />
+
+<item itemtype="Clock" CircId="Clock-143" mainComp="false" Show_id="false" Show_Val="false" Pos="200,828" rotation="0" hflip="1" vflip="1" label="Clock-143" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Voltage="5 V" Freq="1 Hz" Always_On="false" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-144" mainComp="false" Show_id="false" Show_Val="false" Pos="228,792" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-144" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="false" />
+
+<item itemtype="TextComponent" CircId="TextComponent-145" mainComp="false" Show_id="false" Show_Val="false" Pos="468,776" rotation="0" hflip="1" vflip="1" label="TextComponent-145" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="Olhe aqui!" />
+
+<item itemtype="Led" CircId="Led-146" mainComp="false" Show_id="false" Show_Val="false" Pos="492,820" rotation="0" hflip="1" vflip="1" label="Led-146" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" Grounded="false" Threshold="2.4 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="TextComponent" CircId="TextComponent-147" mainComp="false" Show_id="false" Show_Val="false" Pos="180,752" rotation="0" hflip="1" vflip="1" label="TextComponent-147" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="S" />
+
+<item itemtype="TextComponent" CircId="TextComponent-148" mainComp="false" Show_id="false" Show_Val="false" Pos="484,856" rotation="0" hflip="1" vflip="1" label="TextComponent-148" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="_&#xa;q" />
+
+<item itemtype="TextComponent" CircId="TextComponent-149" mainComp="false" Show_id="false" Show_Val="false" Pos="176,888" rotation="0" hflip="1" vflip="1" label="TextComponent-149" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="R" />
+
+<item itemtype="Resistor" CircId="Resistor-150" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="436,820" rotation="0" hflip="1" vflip="1" label="Resistor-150" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="FlipFlopRS" CircId="FlipFlopRS-151" mainComp="false" Show_id="false" Show_Val="false" Pos="348,828" rotation="0" hflip="1" vflip="1" label="FlipFlopRS-151" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Reset_Inverted="true" Clock_Inverted="false" Trigger="Clock" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" pd_n="1 _Gates" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="And Gate" CircId="And Gate-153" mainComp="false" Show_id="false" Show_Val="false" Pos="300,768" rotation="0" hflip="1" vflip="1" label="And Gate-153" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Num_Inputs="2" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="And Gate" CircId="And Gate-154" mainComp="false" Show_id="false" Show_Val="false" Pos="296,896" rotation="0" hflip="1" vflip="1" label="And Gate-154" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Num_Inputs="2" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="FlipFlopJK" CircId="FlipFlopJK-156" mainComp="false" Show_id="false" Show_Val="false" Pos="328,596" rotation="0" hflip="1" vflip="1" label="FlipFlopJK-156" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" UseRS="false" Reset_Inverted="true" Clock_Inverted="true" Trigger="Clock" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" pd_n="1 _Gates" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-157" mainComp="false" Show_id="false" Show_Val="false" Pos="228,556" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-157" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="true" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-158" mainComp="false" Show_id="false" Show_Val="false" Pos="228,636" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-158" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="true" />
+
+<item itemtype="Clock" CircId="Clock-159" mainComp="false" Show_id="false" Show_Val="false" Pos="232,596" rotation="0" hflip="1" vflip="1" label="Clock-159" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Voltage="5 V" Freq="1 Hz" Always_On="true" />
+
+<item itemtype="TextComponent" CircId="TextComponent-160" mainComp="false" Show_id="false" Show_Val="false" Pos="428,544" rotation="0" hflip="1" vflip="1" label="TextComponent-160" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="Olhe aqui!" />
+
+<item itemtype="Resistor" CircId="Resistor-161" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="396,588" rotation="0" hflip="1" vflip="1" label="Resistor-161" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="TextComponent" CircId="TextComponent-162" mainComp="false" Show_id="false" Show_Val="false" Pos="444,624" rotation="0" hflip="1" vflip="1" label="TextComponent-162" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="_&#xa;q" />
+
+<item itemtype="Led" CircId="Led-163" mainComp="false" Show_id="false" Show_Val="false" Pos="452,588" rotation="0" hflip="1" vflip="1" label="Led-163" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" Grounded="false" Threshold="2.4 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Ground" CircId="Ground-164" mainComp="false" Show_id="false" Show_Val="false" Pos="492,664" rotation="0" hflip="1" vflip="1" label="Ground-164" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Led" CircId="Led-165" mainComp="false" Show_id="false" Show_Val="false" Pos="400,324" rotation="0" hflip="1" vflip="1" label="Led-165" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" Grounded="false" Threshold="2.4 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="FlipFlopJK" CircId="FlipFlopJK-166" mainComp="false" Show_id="false" Show_Val="false" Pos="288,332" rotation="0" hflip="1" vflip="1" label="FlipFlopJK-166" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" UseRS="false" Reset_Inverted="true" Clock_Inverted="true" Trigger="Clock" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" pd_n="1 _Gates" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Ground" CircId="Ground-167" mainComp="false" Show_id="false" Show_Val="false" Pos="440,400" rotation="0" hflip="1" vflip="1" label="Ground-167" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="TextComponent" CircId="TextComponent-169" mainComp="false" Show_id="false" Show_Val="false" Pos="376,280" rotation="0" hflip="1" vflip="1" label="TextComponent-169" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="Olhe aqui!" />
+
+<item itemtype="TextComponent" CircId="TextComponent-170" mainComp="false" Show_id="false" Show_Val="false" Pos="392,360" rotation="0" hflip="1" vflip="1" label="TextComponent-170" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="_&#xa;q" />
+
+<item itemtype="Clock" CircId="Clock-171" mainComp="false" Show_id="false" Show_Val="false" Pos="224,332" rotation="0" hflip="1" vflip="1" label="Clock-171" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Voltage="5 V" Freq="1000 Hz" Always_On="true" />
+
+<item itemtype="Resistor" CircId="Resistor-173" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="344,324" rotation="0" hflip="1" vflip="1" label="Resistor-173" idLabPos="-16,-24" labelrot="0" valLabPos="-9.92751,4.34387" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Rail" CircId="Rail-175" mainComp="false" ShowProp="Voltage" Show_id="false" Show_Val="true" Pos="268,296" rotation="90" hflip="1" vflip="1" label="Rail-175" idLabPos="-5,-10" labelrot="-90" valLabPos="-12,6" valLabRot="-90" Voltage="5 V" />
+
+<item itemtype="Oscope" CircId="Oscope-177" mainComp="false" Show_id="false" Show_Val="false" Pos="584,388" rotation="0" hflip="1" vflip="1" label="Oscope-177" idLabPos="-90,-100" labelrot="0" valLabPos="-16,20" valLabRot="0" Basic_X="135 _px" Basic_Y="135 _px" BufferSize="600000" connectGnd="true" InputImped="10 MΩ" TimDiv="1000000000" TimPos="0,0,0,0," VolDiv="1,1,1,1," Tunnels=",,,," Trigger="4" Filter="0.1 V" AutoSC="4" Tracks="2" HideCh="false,false,false,false," VolPos="0,0,0,0," />
+
+<item itemtype="FlipFlopJK" CircId="FlipFlopJK-180" mainComp="false" Show_id="false" Show_Val="false" Pos="412,20" rotation="0" hflip="1" vflip="1" label="FlipFlopJK-180" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" UseRS="true" Reset_Inverted="false" Clock_Inverted="true" Trigger="Clock" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" pd_n="1 _Gates" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Rail" CircId="Rail-183" mainComp="false" ShowProp="Voltage" Show_id="false" Show_Val="true" Pos="388,-28" rotation="90" hflip="1" vflip="1" label="Rail-183" idLabPos="-5,-10" labelrot="-90" valLabPos="-12,6" valLabRot="-90" Voltage="5 V" />
+
+<item itemtype="Resistor" CircId="Resistor-186" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="440,-24" rotation="450" hflip="1" vflip="1" label="Resistor-186" idLabPos="-16,-24" labelrot="0" valLabPos="-9.92751,4.34387" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Ground" CircId="Ground-187" mainComp="false" Show_id="false" Show_Val="false" Pos="440,-132" rotation="540" hflip="1" vflip="1" label="Ground-187" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Led" CircId="Led-190" mainComp="false" Show_id="false" Show_Val="false" Pos="440,-80" rotation="630" hflip="1" vflip="1" label="Led-190" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" Grounded="false" Threshold="2.4 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Clock" CircId="Clock-191" mainComp="false" Show_id="false" Show_Val="false" Pos="476,20" rotation="0" hflip="1" vflip="1" label="Clock-191" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Voltage="5 V" Freq="100 Hz" Always_On="true" />
+
+<item itemtype="Led" CircId="Led-192" mainComp="false" Show_id="false" Show_Val="false" Pos="564,-76" rotation="630" hflip="1" vflip="1" label="Led-192" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" Grounded="false" Threshold="2.4 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Ground" CircId="Ground-193" mainComp="false" Show_id="false" Show_Val="false" Pos="564,-128" rotation="540" hflip="1" vflip="1" label="Ground-193" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Resistor" CircId="Resistor-195" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="564,-20" rotation="450" hflip="1" vflip="1" label="Resistor-195" idLabPos="-16,-24" labelrot="0" valLabPos="-9.92751,4.34387" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Rail" CircId="Rail-196" mainComp="false" ShowProp="Voltage" Show_id="false" Show_Val="true" Pos="504,-24" rotation="90" hflip="1" vflip="1" label="Rail-196" idLabPos="-5,-10" labelrot="-90" valLabPos="-12,6" valLabRot="-90" Voltage="5 V" />
+
+<item itemtype="FlipFlopJK" CircId="FlipFlopJK-197" mainComp="false" Show_id="false" Show_Val="false" Pos="528,24" rotation="0" hflip="1" vflip="1" label="FlipFlopJK-197" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" UseRS="true" Reset_Inverted="false" Clock_Inverted="true" Trigger="Clock" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" pd_n="1 _Gates" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Led" CircId="Led-199" mainComp="false" Show_id="false" Show_Val="false" Pos="340,-80" rotation="630" hflip="1" vflip="1" label="Led-199" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" Grounded="false" Threshold="2.4 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Ground" CircId="Ground-200" mainComp="false" Show_id="false" Show_Val="false" Pos="340,-132" rotation="540" hflip="1" vflip="1" label="Ground-200" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Resistor" CircId="Resistor-202" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="340,-24" rotation="450" hflip="1" vflip="1" label="Resistor-202" idLabPos="-16,-24" labelrot="0" valLabPos="-9.92751,4.34387" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Rail" CircId="Rail-203" mainComp="false" ShowProp="Voltage" Show_id="false" Show_Val="true" Pos="288,-28" rotation="90" hflip="1" vflip="1" label="Rail-203" idLabPos="-5,-10" labelrot="-90" valLabPos="-12,6" valLabRot="-90" Voltage="5 V" />
+
+<item itemtype="FlipFlopJK" CircId="FlipFlopJK-204" mainComp="false" Show_id="false" Show_Val="false" Pos="312,20" rotation="0" hflip="1" vflip="1" label="FlipFlopJK-204" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" UseRS="true" Reset_Inverted="false" Clock_Inverted="true" Trigger="Clock" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" pd_n="1 _Gates" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="FlipFlopJK" CircId="FlipFlopJK-207" mainComp="false" Show_id="false" Show_Val="false" Pos="212,24" rotation="0" hflip="1" vflip="1" label="FlipFlopJK-207" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" UseRS="true" Reset_Inverted="false" Clock_Inverted="true" Trigger="Clock" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" pd_n="1 _Gates" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Led" CircId="Led-208" mainComp="false" Show_id="false" Show_Val="false" Pos="240,-76" rotation="630" hflip="1" vflip="1" label="Led-208" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" Grounded="false" Threshold="2.4 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Resistor" CircId="Resistor-209" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="240,-20" rotation="450" hflip="1" vflip="1" label="Resistor-209" idLabPos="-16,-24" labelrot="0" valLabPos="-9.92751,4.34387" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Ground" CircId="Ground-210" mainComp="false" Show_id="false" Show_Val="false" Pos="240,-128" rotation="540" hflip="1" vflip="1" label="Ground-210" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Rail" CircId="Rail-211" mainComp="false" ShowProp="Voltage" Show_id="false" Show_Val="true" Pos="188,-24" rotation="90" hflip="1" vflip="1" label="Rail-211" idLabPos="-5,-10" labelrot="-90" valLabPos="-12,6" valLabRot="-90" Voltage="5 V" />
+
+<item itemtype="Seven Segment" CircId="Seven Segment-213" mainComp="false" Show_id="false" Show_Val="false" Pos="872,124" rotation="0" hflip="1" vflip="1" label="Seven Segment-213" idLabPos="20,-44" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" NumDisplays="1" Vertical_Pins="false" CommonCathode="true" Threshold="2.4 V" MaxCurrent="20 mA" Resistance="1 Ω" />
+
+<item itemtype="Subcircuit" CircId="CD4511-214" mainComp="false" Show_id="true" Show_Val="false" Pos="740,92" rotation="0" hflip="1" vflip="1" label="CD4511-214" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1e+09 Ω" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" Logic_Symbol="true" />
+
+<item itemtype="ResistorDip" CircId="ResistorDip-215" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="816,124" rotation="0" hflip="1" vflip="1" label="ResistorDip-215" idLabPos="-24,-40" labelrot="0" valLabPos="4,-26" valLabRot="90" Resistance="220 Ω" Size="7" PullUp="false" PuVolt="5 V" />
+
+<item itemtype="Rail" CircId="Rail-221" mainComp="false" ShowProp="Voltage" Show_id="false" Show_Val="true" Pos="696,136" rotation="90" hflip="1" vflip="1" label="Rail-221" idLabPos="-5,-10" labelrot="-90" valLabPos="-12,6" valLabRot="-90" Voltage="5 V" />
+
+<item itemtype="Ground" CircId="Ground-223" mainComp="false" Show_id="false" Show_Val="false" Pos="724,180" rotation="0" hflip="1" vflip="1" label="Ground-223" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Ground" CircId="Ground-224" mainComp="false" Show_id="false" Show_Val="false" Pos="880,192" rotation="0" hflip="1" vflip="1" label="Ground-224" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="And Gate" CircId="And Gate-225" mainComp="false" Show_id="false" Show_Val="false" Pos="664,184" rotation="0" hflip="1" vflip="1" label="And Gate-225" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Num_Inputs="4" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Buffer" CircId="Buffer-226" mainComp="false" Show_id="false" Show_Val="false" Pos="604,168" rotation="0" hflip="1" vflip="1" label="Buffer-226" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="true" Open_Collector="false" Tristate="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Buffer" CircId="Buffer-227" mainComp="false" Show_id="false" Show_Val="false" Pos="604,188" rotation="0" hflip="1" vflip="1" label="Buffer-227" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="true" Open_Collector="false" Tristate="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Node" CircId="Node-8" mainComp="false" Pos="-256,-212" />
+
+<item itemtype="Node" CircId="Node-15" mainComp="false" Pos="-156,88" />
+
+<item itemtype="Node" CircId="Node-24" mainComp="false" Pos="-176,156" />
+
+<item itemtype="Node" CircId="Node-82" mainComp="false" Pos="-296,552" />
+
+<item itemtype="Node" CircId="Node-97" mainComp="false" Pos="-300,776" />
+
+<item itemtype="Node" CircId="Node-155" mainComp="false" Pos="388,820" />
+
+<item itemtype="Node" CircId="Node-176" mainComp="false" Pos="268,324" />
+
+<item itemtype="Node" CircId="Node-178" mainComp="false" Pos="320,324" />
+
+<item itemtype="Node" CircId="Node-179" mainComp="false" Pos="252,332" />
+
+<item itemtype="Node" CircId="Node-185" mainComp="false" Pos="388,12" />
+
+<item itemtype="Node" CircId="Node-194" mainComp="false" Pos="504,16" />
+
+<item itemtype="Node" CircId="Node-198" mainComp="false" Pos="564,16" />
+
+<item itemtype="Node" CircId="Node-201" mainComp="false" Pos="288,12" />
+
+<item itemtype="Node" CircId="Node-205" mainComp="false" Pos="440,12" />
+
+<item itemtype="Node" CircId="Node-206" mainComp="false" Pos="188,16" />
+
+<item itemtype="Node" CircId="Node-212" mainComp="false" Pos="340,12" />
+
+<item itemtype="Node" CircId="Node-216" mainComp="false" Pos="564,56" />
+
+<item itemtype="Node" CircId="Node-218" mainComp="false" Pos="440,40" />
+
+<item itemtype="Node" CircId="Node-219" mainComp="false" Pos="340,52" />
+
+<item itemtype="Node" CircId="Node-220" mainComp="false" Pos="240,16" />
+
+<item itemtype="Node" CircId="Node-222" mainComp="false" Pos="712,140" />
+
+<item itemtype="Node" CircId="Node-228" mainComp="false" Pos="564,100" />
+
+<item itemtype="Node" CircId="Node-229" mainComp="false" Pos="440,108" />
+
+<item itemtype="Node" CircId="Node-230" mainComp="false" Pos="340,116" />
+
+<item itemtype="Node" CircId="Node-231" mainComp="false" Pos="240,124" />
+
+<item itemtype="Node" CircId="Node-232" mainComp="false" Pos="320,76" />
+
+<item itemtype="Node" CircId="Node-233" mainComp="false" Pos="420,76" />
+
+<item itemtype="Node" CircId="Node-234" mainComp="false" Pos="536,76" />
+
+<item itemtype="Connector" uid="Connector-1" startpinid="Resistor-5-rPin" endpinid="Led-4-lPin" pointList="-204,-212,-188,-212" />
+
+<item itemtype="Connector" uid="Connector-3" startpinid="Led-4-rPin" endpinid="Ground-6-Gnd" pointList="-156,-212,-144,-212,-144,-180" />
+
+<item itemtype="Connector" uid="Connector-4" startpinid="Node-8-1" endpinid="Oscope-7-Pin0" pointList="-256,-212,-256,-132,-116,-132" />
+
+<item itemtype="Connector" uid="Connector-5" startpinid="Resistor-5-lPin" endpinid="Node-8-0" pointList="-236,-212,-256,-212" />
+
+<item itemtype="Connector" uid="Connector-6" startpinid="Node-8-2" endpinid="Clock-2-outnod" pointList="-256,-212,-276,-212" />
+
+<item itemtype="Connector" uid="Connector-13" startpinid="Led-11-rPin" endpinid="Ground-13-Gnd" pointList="-48,88,-36,88,-36,144" />
+
+<item itemtype="Connector" uid="Connector-15" startpinid="Node-15-1" endpinid="Resistor-14-lPin" pointList="-156,88,-132,88" />
+
+<item itemtype="Connector" uid="Connector-16" startpinid="Or Gate-9-out" endpinid="Node-15-0" pointList="-184,88,-156,88" />
+
+<item itemtype="Connector" uid="Connector-17" startpinid="Node-15-2" endpinid="Or Gate-10-in0" pointList="-156,88,-156,120,-232,120,-232,152,-216,152" />
+
+<item itemtype="Connector" uid="Connector-18" startpinid="Resistor-14-rPin" endpinid="Led-11-lPin" pointList="-100,88,-80,88" />
+
+<item itemtype="Connector" uid="Connector-19" startpinid="Clock-16-outnod" endpinid="Or Gate-9-in0" pointList="-256,84,-216,84" />
+
+<item itemtype="Connector" uid="Connector-20" startpinid="Clock-17-outnod" endpinid="Or Gate-10-in1" pointList="-260,160,-216,160" />
+
+<item itemtype="Connector" uid="Connector-23" startpinid="Led-21-rPin" endpinid="Ground-23-Gnd" pointList="-68,156,-56,156,-56,212" />
+
+<item itemtype="Connector" uid="Connector-24" startpinid="Resistor-22-rPin" endpinid="Led-21-lPin" pointList="-120,156,-100,156" />
+
+<item itemtype="Connector" uid="Connector-26" startpinid="Node-24-1" endpinid="Resistor-22-lPin" pointList="-176,156,-152,156" />
+
+<item itemtype="Connector" uid="Connector-27" startpinid="Or Gate-9-in1" endpinid="Node-24-0" pointList="-216,92,-216,136,-176,136,-176,156" />
+
+<item itemtype="Connector" uid="Connector-28" startpinid="Node-24-2" endpinid="Or Gate-10-out" pointList="-176,156,-184,156" />
+
+<item itemtype="Connector" uid="Connector-61" startpinid="Resistor-57-rPin" endpinid="Led-59-lPin" pointList="-100,360,-76,360" />
+
+<item itemtype="Connector" uid="Connector-62" startpinid="Resistor-58-rPin" endpinid="Led-60-lPin" pointList="-100,392,-76,392" />
+
+<item itemtype="Connector" uid="Connector-63" startpinid="Resistor-57-lPin" endpinid="FlipFlopRS-55-out0" pointList="-132,360,-164,360,-164,364" />
+
+<item itemtype="Connector" uid="Connector-64" startpinid="Resistor-58-lPin" endpinid="FlipFlopRS-55-out1" pointList="-132,392,-164,392,-164,380" />
+
+<item itemtype="Connector" uid="Connector-65" startpinid="FlipFlopRS-55-in0" endpinid="Fixed Voltage-53-outnod" pointList="-204,364,-204,344,-248,344" />
+
+<item itemtype="Connector" uid="Connector-66" startpinid="FlipFlopRS-55-in1" endpinid="Fixed Voltage-54-outnod" pointList="-204,380,-204,400,-248,400" />
+
+<item itemtype="Connector" uid="Connector-68" startpinid="Led-60-rPin" endpinid="Ground-61-Gnd" pointList="-44,392,-36,392,-36,416" />
+
+<item itemtype="Connector" uid="Connector-69" startpinid="Led-59-rPin" endpinid="Ground-63-Gnd" pointList="-44,360,-20,360,-20,416" />
+
+<item itemtype="Connector" uid="Connector-70" startpinid="Resistor-64-lPin" endpinid="FlipFlopRS-67-out0" pointList="-112,544,-144,544" />
+
+<item itemtype="Connector" uid="Connector-73" startpinid="Resistor-64-rPin" endpinid="Led-75-lPin" pointList="-80,544,-56,544" />
+
+<item itemtype="Connector" uid="Connector-77" startpinid="Led-75-rPin" endpinid="Ground-74-Gnd" pointList="-24,544,0,544,0,604" />
+
+<item itemtype="Connector" uid="Connector-78" startpinid="And Gate-76-out" endpinid="FlipFlopRS-67-in0" pointList="-224,536,-184,536,-184,544" />
+
+<item itemtype="Connector" uid="Connector-79" startpinid="And Gate-77-out" endpinid="FlipFlopRS-67-in1" pointList="-224,572,-184,572,-184,560" />
+
+<item itemtype="Connector" uid="Connector-84" startpinid="Fixed Voltage-80-outnod" endpinid="And Gate-76-in0" pointList="-288,516,-256,516,-256,532" />
+
+<item itemtype="Connector" uid="Connector-85" startpinid="Fixed Voltage-81-outnod" endpinid="And Gate-77-in1" pointList="-288,592,-256,592,-256,576" />
+
+<item itemtype="Connector" uid="Connector-88" startpinid="Clock-78-outnod" endpinid="Node-82-1" pointList="-328,552,-296,552" />
+
+<item itemtype="Connector" uid="Connector-89" startpinid="And Gate-77-in0" endpinid="Node-82-0" pointList="-256,568,-296,568,-296,552" />
+
+<item itemtype="Connector" uid="Connector-90" startpinid="Node-82-2" endpinid="And Gate-76-in1" pointList="-296,552,-296,540,-256,540" />
+
+<item itemtype="Connector" uid="Connector-91" startpinid="Led-87-rPin" endpinid="Ground-95-Gnd" pointList="-28,768,-4,768,-4,828" />
+
+<item itemtype="Connector" uid="Connector-93" startpinid="And Gate-91-out" endpinid="FlipFlopRS-88-in0" pointList="-228,760,-188,760,-188,768" />
+
+<item itemtype="Connector" uid="Connector-94" startpinid="Fixed Voltage-92-outnod" endpinid="And Gate-91-in0" pointList="-292,740,-260,740,-260,756" />
+
+<item itemtype="Connector" uid="Connector-97" startpinid="Fixed Voltage-90-outnod" endpinid="And Gate-84-in1" pointList="-292,816,-260,816,-260,800" />
+
+<item itemtype="Connector" uid="Connector-98" startpinid="And Gate-84-out" endpinid="FlipFlopRS-88-in1" pointList="-228,796,-188,796,-188,784" />
+
+<item itemtype="Connector" uid="Connector-99" startpinid="Resistor-93-rPin" endpinid="Led-87-lPin" pointList="-84,768,-60,768" />
+
+<item itemtype="Connector" uid="Connector-100" startpinid="Resistor-93-lPin" endpinid="FlipFlopRS-88-out0" pointList="-116,768,-148,768" />
+
+<item itemtype="Connector" uid="Connector-102" startpinid="Fixed Voltage-96-outnod" endpinid="Node-97-1" pointList="-324,776,-300,776" />
+
+<item itemtype="Connector" uid="Connector-103" startpinid="And Gate-84-in0" endpinid="Node-97-0" pointList="-260,792,-300,792,-300,776" />
+
+<item itemtype="Connector" uid="Connector-104" startpinid="Node-97-2" endpinid="And Gate-91-in1" pointList="-300,776,-300,764,-260,764" />
+
+<item itemtype="Connector" uid="Connector-113" startpinid="Fixed Voltage-102-outnod" endpinid="FlipFlopRS-98-in0" pointList="-172,988,-84,988,-84,1016" />
+
+<item itemtype="Connector" uid="Connector-114" startpinid="Fixed Voltage-101-outnod" endpinid="FlipFlopRS-98-in1" pointList="-172,1064,-84,1064,-84,1032" />
+
+<item itemtype="Connector" uid="Connector-115" startpinid="Clock-105-outnod" endpinid="FlipFlopRS-98-in2" pointList="-140,1024,-84,1024" />
+
+<item itemtype="Connector" uid="Connector-117" startpinid="Resistor-107-rPin" endpinid="Led-109-lPin" pointList="20,1016,44,1016" />
+
+<item itemtype="Connector" uid="Connector-118" startpinid="Led-109-rPin" endpinid="Ground-108-Gnd" pointList="76,1016,100,1016,100,1076" />
+
+<item itemtype="Connector" uid="Connector-119" startpinid="Resistor-107-lPin" endpinid="FlipFlopRS-98-out0" pointList="-12,1016,-44,1016" />
+
+<item itemtype="Connector" uid="Connector-120" startpinid="Resistor-121-rPin" endpinid="Led-124-lPin" pointList="-380,1020,-356,1020" />
+
+<item itemtype="Connector" uid="Connector-121" startpinid="Fixed Voltage-117-outnod" endpinid="FlipFlopRS-120-in1" pointList="-572,1068,-484,1068,-484,1036" />
+
+<item itemtype="Connector" uid="Connector-122" startpinid="Clock-123-outnod" endpinid="FlipFlopRS-120-in2" pointList="-540,1028,-484,1028" />
+
+<item itemtype="Connector" uid="Connector-123" startpinid="Fixed Voltage-119-outnod" endpinid="FlipFlopRS-120-in0" pointList="-572,992,-484,992,-484,1020" />
+
+<item itemtype="Connector" uid="Connector-124" startpinid="Led-124-rPin" endpinid="Ground-118-Gnd" pointList="-324,1020,-300,1020,-300,1080" />
+
+<item itemtype="Connector" uid="Connector-125" startpinid="Resistor-121-lPin" endpinid="FlipFlopRS-120-out0" pointList="-412,1020,-444,1020" />
+
+<item itemtype="Connector" uid="Connector-127" startpinid="Resistor-129-rPin" endpinid="Led-128-lPin" pointList="-380,1124,-356,1124" />
+
+<item itemtype="Connector" uid="Connector-128" startpinid="Led-128-rPin" endpinid="Ground-127-Gnd" pointList="-324,1124,-300,1124,-300,1184" />
+
+<item itemtype="Connector" uid="Connector-129" startpinid="Resistor-129-lPin" endpinid="FlipFlopRS-120-out1" pointList="-412,1124,-412,1036,-444,1036" />
+
+<item itemtype="Connector" uid="Connector-130" startpinid="Resistor-135-rPin" endpinid="Led-138-lPin" pointList="432,1044,456,1044" />
+
+<item itemtype="Connector" uid="Connector-131" startpinid="Fixed Voltage-131-outnod" endpinid="FlipFlopRS-134-in1" pointList="240,1092,328,1092,328,1060" />
+
+<item itemtype="Connector" uid="Connector-132" startpinid="Clock-137-outnod" endpinid="FlipFlopRS-134-in2" pointList="272,1052,328,1052" />
+
+<item itemtype="Connector" uid="Connector-133" startpinid="Fixed Voltage-133-outnod" endpinid="FlipFlopRS-134-in0" pointList="240,1016,328,1016,328,1044" />
+
+<item itemtype="Connector" uid="Connector-134" startpinid="Led-138-rPin" endpinid="Ground-132-Gnd" pointList="488,1044,512,1044,512,1104" />
+
+<item itemtype="Connector" uid="Connector-135" startpinid="Resistor-135-lPin" endpinid="FlipFlopRS-134-out0" pointList="400,1044,368,1044" />
+
+<item itemtype="Connector" uid="Connector-136" startpinid="Led-146-rPin" endpinid="Ground-141-Gnd" pointList="508,820,532,820,532,880" />
+
+<item itemtype="Connector" uid="Connector-137" startpinid="Resistor-150-rPin" endpinid="Led-146-lPin" pointList="452,820,476,820" />
+
+<item itemtype="Connector" uid="Connector-140" startpinid="Clock-143-outnod" endpinid="FlipFlopRS-151-in2" pointList="216,828,332,828" />
+
+<item itemtype="Connector" uid="Connector-146" startpinid="FlipFlopRS-151-in1" endpinid="And Gate-154-out" pointList="332,836,312,836,312,896" />
+
+<item itemtype="Connector" uid="Connector-147" startpinid="FlipFlopRS-151-in0" endpinid="And Gate-153-out" pointList="332,820,332,768,316,768" />
+
+<item itemtype="Connector" uid="Connector-148" startpinid="And Gate-154-in0" endpinid="Node-155-1" pointList="280,892,268,892,268,728,388,728,388,820" />
+
+<item itemtype="Connector" uid="Connector-149" startpinid="Resistor-150-lPin" endpinid="Node-155-0" pointList="420,820,388,820" />
+
+<item itemtype="Connector" uid="Connector-150" startpinid="Node-155-2" endpinid="FlipFlopRS-151-out0" pointList="388,820,372,820" />
+
+<item itemtype="Connector" uid="Connector-151" startpinid="Fixed Voltage-144-outnod" endpinid="And Gate-153-in0" pointList="244,792,244,764,284,764" />
+
+<item itemtype="Connector" uid="Connector-152" startpinid="Fixed Voltage-142-outnod" endpinid="And Gate-154-in1" pointList="244,868,244,900,280,900" />
+
+<item itemtype="Connector" uid="Connector-153" startpinid="And Gate-153-in1" endpinid="FlipFlopRS-151-out1" pointList="284,772,256,772,256,924,372,924,372,836" />
+
+<item itemtype="Connector" uid="Connector-155" startpinid="Fixed Voltage-157-outnod" endpinid="FlipFlopJK-156-in0" pointList="244,556,312,556,312,588" />
+
+<item itemtype="Connector" uid="Connector-156" startpinid="Fixed Voltage-158-outnod" endpinid="FlipFlopJK-156-in1" pointList="244,636,312,636,312,604" />
+
+<item itemtype="Connector" uid="Connector-157" startpinid="Clock-159-outnod" endpinid="FlipFlopJK-156-in4" pointList="248,596,312,596" />
+
+<item itemtype="Connector" uid="Connector-158" startpinid="Led-163-rPin" endpinid="Ground-164-Gnd" pointList="468,588,492,588,492,648" />
+
+<item itemtype="Connector" uid="Connector-159" startpinid="Resistor-161-rPin" endpinid="Led-163-lPin" pointList="412,588,436,588" />
+
+<item itemtype="Connector" uid="Connector-161" startpinid="FlipFlopJK-156-out0" endpinid="Resistor-161-lPin" pointList="352,588,380,588" />
+
+<item itemtype="Connector" uid="Connector-166" startpinid="Led-165-rPin" endpinid="Ground-167-Gnd" pointList="416,324,440,324,440,384" />
+
+<item itemtype="Connector" uid="Connector-167" startpinid="Resistor-173-rPin" endpinid="Led-165-lPin" pointList="360,324,384,324" />
+
+<item itemtype="Connector" uid="Connector-169" startpinid="FlipFlopJK-166-in0" endpinid="Node-176-1" pointList="272,324,268,324" />
+
+<item itemtype="Connector" uid="Connector-170" startpinid="FlipFlopJK-166-in1" endpinid="Node-176-0" pointList="272,340,268,340,268,324" />
+
+<item itemtype="Connector" uid="Connector-171" startpinid="Node-176-2" endpinid="Rail-175-outnod" pointList="268,324,268,312" />
+
+<item itemtype="Connector" uid="Connector-172" startpinid="Node-178-1" endpinid="Oscope-177-Pin0" pointList="320,324,320,236,496,236,496,340" />
+
+<item itemtype="Connector" uid="Connector-173" startpinid="FlipFlopJK-166-out0" endpinid="Node-178-0" pointList="312,324,320,324" />
+
+<item itemtype="Connector" uid="Connector-174" startpinid="Node-178-2" endpinid="Resistor-173-lPin" pointList="320,324,328,324" />
+
+<item itemtype="Connector" uid="Connector-175" startpinid="Node-179-1" endpinid="Oscope-177-Pin1" pointList="252,332,252,432,480,432,480,372,496,372" />
+
+<item itemtype="Connector" uid="Connector-176" startpinid="Clock-171-outnod" endpinid="Node-179-0" pointList="240,332,252,332" />
+
+<item itemtype="Connector" uid="Connector-177" startpinid="Node-179-2" endpinid="FlipFlopJK-166-in4" pointList="252,332,272,332" />
+
+<item itemtype="Connector" uid="Connector-188" startpinid="FlipFlopJK-180-in0" endpinid="Node-185-1" pointList="396,12,388,12" />
+
+<item itemtype="Connector" uid="Connector-189" startpinid="FlipFlopJK-180-in1" endpinid="Node-185-0" pointList="396,28,388,28,388,12" />
+
+<item itemtype="Connector" uid="Connector-190" startpinid="Node-185-2" endpinid="Rail-183-outnod" pointList="388,12,388,-12" />
+
+<item itemtype="Connector" uid="Connector-194" startpinid="Resistor-186-lPin" endpinid="Led-190-lPin" pointList="440,-40,440,-64" />
+
+<item itemtype="Connector" uid="Connector-195" startpinid="Led-190-rPin" endpinid="Ground-187-Gnd" pointList="440,-96,440,-116" />
+
+<item itemtype="Connector" uid="Connector-196" startpinid="Resistor-195-lPin" endpinid="Led-192-lPin" pointList="564,-36,564,-60" />
+
+<item itemtype="Connector" uid="Connector-197" startpinid="Clock-191-outnod" endpinid="FlipFlopJK-197-in4" pointList="492,20,512,20,512,24" />
+
+<item itemtype="Connector" uid="Connector-198" startpinid="FlipFlopJK-197-in0" endpinid="Node-194-1" pointList="512,16,504,16" />
+
+<item itemtype="Connector" uid="Connector-199" startpinid="FlipFlopJK-197-in1" endpinid="Node-194-0" pointList="512,32,504,32,504,16" />
+
+<item itemtype="Connector" uid="Connector-201" startpinid="Led-192-rPin" endpinid="Ground-193-Gnd" pointList="564,-92,564,-112" />
+
+<item itemtype="Connector" uid="Connector-202" startpinid="Node-194-2" endpinid="Rail-196-outnod" pointList="504,16,504,-8" />
+
+<item itemtype="Connector" uid="Connector-205" startpinid="Resistor-195-rPin" endpinid="Node-198-0" pointList="564,-4,564,16" />
+
+<item itemtype="Connector" uid="Connector-206" startpinid="Node-198-2" endpinid="FlipFlopJK-197-out0" pointList="564,16,552,16" />
+
+<item itemtype="Connector" uid="Connector-208" startpinid="Resistor-202-lPin" endpinid="Led-199-lPin" pointList="340,-40,340,-64" />
+
+<item itemtype="Connector" uid="Connector-209" startpinid="FlipFlopJK-204-in0" endpinid="Node-201-1" pointList="296,12,288,12" />
+
+<item itemtype="Connector" uid="Connector-210" startpinid="FlipFlopJK-204-in1" endpinid="Node-201-0" pointList="296,28,288,28,288,12" />
+
+<item itemtype="Connector" uid="Connector-212" startpinid="Led-199-rPin" endpinid="Ground-200-Gnd" pointList="340,-96,340,-116" />
+
+<item itemtype="Connector" uid="Connector-213" startpinid="Node-201-2" endpinid="Rail-203-outnod" pointList="288,12,288,-12" />
+
+<item itemtype="Connector" uid="Connector-215" startpinid="Resistor-186-rPin" endpinid="Node-205-0" pointList="440,-8,440,12" />
+
+<item itemtype="Connector" uid="Connector-216" startpinid="Node-205-2" endpinid="FlipFlopJK-180-out0" pointList="440,12,436,12" />
+
+<item itemtype="Connector" uid="Connector-218" startpinid="Resistor-209-lPin" endpinid="Led-208-lPin" pointList="240,-36,240,-60" />
+
+<item itemtype="Connector" uid="Connector-220" startpinid="FlipFlopJK-207-in0" endpinid="Node-206-1" pointList="196,16,188,16" />
+
+<item itemtype="Connector" uid="Connector-221" startpinid="Led-208-rPin" endpinid="Ground-210-Gnd" pointList="240,-92,240,-112" />
+
+<item itemtype="Connector" uid="Connector-222" startpinid="Node-206-2" endpinid="Rail-211-outnod" pointList="188,16,188,-8" />
+
+<item itemtype="Connector" uid="Connector-223" startpinid="FlipFlopJK-207-in1" endpinid="Node-206-0" pointList="196,32,188,32,188,16" />
+
+<item itemtype="Connector" uid="Connector-225" startpinid="Resistor-202-rPin" endpinid="Node-212-0" pointList="340,-8,340,12" />
+
+<item itemtype="Connector" uid="Connector-226" startpinid="Node-212-2" endpinid="FlipFlopJK-204-out0" pointList="340,12,336,12" />
+
+<item itemtype="Connector" uid="Connector-230" startpinid="CD4511-214-A" endpinid="ResistorDip-215-resistor0-ePin0" pointList="780,100,800,100" />
+
+<item itemtype="Connector" uid="Connector-231" startpinid="CD4511-214-B" endpinid="ResistorDip-215-resistor1-ePin2" pointList="780,108,800,108" />
+
+<item itemtype="Connector" uid="Connector-232" startpinid="CD4511-214-C" endpinid="ResistorDip-215-resistor2-ePin4" pointList="780,116,800,116" />
+
+<item itemtype="Connector" uid="Connector-233" startpinid="CD4511-214-D" endpinid="ResistorDip-215-resistor3-ePin6" pointList="780,124,800,124" />
+
+<item itemtype="Connector" uid="Connector-234" startpinid="CD4511-214-E" endpinid="ResistorDip-215-resistor4-ePin8" pointList="780,132,800,132" />
+
+<item itemtype="Connector" uid="Connector-235" startpinid="CD4511-214-F" endpinid="ResistorDip-215-resistor5-ePin10" pointList="780,140,800,140" />
+
+<item itemtype="Connector" uid="Connector-236" startpinid="CD4511-214-G" endpinid="ResistorDip-215-resistor6-ePin12" pointList="780,148,800,148" />
+
+<item itemtype="Connector" uid="Connector-237" startpinid="ResistorDip-215-resistor0-ePin1" endpinid="Seven Segment-213-pin_a" pointList="832,100,848,100" />
+
+<item itemtype="Connector" uid="Connector-238" startpinid="ResistorDip-215-resistor1-ePin3" endpinid="Seven Segment-213-pin_b" pointList="832,108,848,108" />
+
+<item itemtype="Connector" uid="Connector-239" startpinid="ResistorDip-215-resistor2-ePin5" endpinid="Seven Segment-213-pin_c" pointList="832,116,848,116" />
+
+<item itemtype="Connector" uid="Connector-240" startpinid="ResistorDip-215-resistor3-ePin7" endpinid="Seven Segment-213-pin_d" pointList="832,124,848,124" />
+
+<item itemtype="Connector" uid="Connector-241" startpinid="ResistorDip-215-resistor4-ePin9" endpinid="Seven Segment-213-pin_e" pointList="832,132,848,132" />
+
+<item itemtype="Connector" uid="Connector-242" startpinid="ResistorDip-215-resistor5-ePin11" endpinid="Seven Segment-213-pin_f" pointList="832,140,848,140" />
+
+<item itemtype="Connector" uid="Connector-243" startpinid="ResistorDip-215-resistor6-ePin13" endpinid="Seven Segment-213-pin_g" pointList="832,148,848,148" />
+
+<item itemtype="Connector" uid="Connector-245" startpinid="FlipFlopJK-180-in4" endpinid="Node-216-0" pointList="396,20,368,20,368,56,564,56" />
+
+<item itemtype="Connector" uid="Connector-246" startpinid="Node-216-2" endpinid="Node-198-1" pointList="564,56,564,16" />
+
+<item itemtype="Connector" uid="Connector-253" startpinid="FlipFlopJK-204-in4" endpinid="Node-218-0" pointList="296,20,264,20,264,40,440,40" />
+
+<item itemtype="Connector" uid="Connector-254" startpinid="Node-218-2" endpinid="Node-205-1" pointList="440,40,440,12" />
+
+<item itemtype="Connector" uid="Connector-256" startpinid="Node-212-1" endpinid="Node-219-0" pointList="340,12,340,52" />
+
+<item itemtype="Connector" uid="Connector-257" startpinid="Node-219-2" endpinid="FlipFlopJK-207-in4" pointList="340,52,172,52,172,24,196,24" />
+
+<item itemtype="Connector" uid="Connector-259" startpinid="Resistor-209-rPin" endpinid="Node-220-0" pointList="240,-4,240,16" />
+
+<item itemtype="Connector" uid="Connector-260" startpinid="Node-220-2" endpinid="FlipFlopJK-207-out0" pointList="240,16,236,16" />
+
+<item itemtype="Connector" uid="Connector-262" startpinid="CD4511-214-!BL" endpinid="Node-222-1" pointList="732,140,712,140" />
+
+<item itemtype="Connector" uid="Connector-263" startpinid="CD4511-214-!LT" endpinid="Node-222-0" pointList="732,132,712,132,712,140" />
+
+<item itemtype="Connector" uid="Connector-264" startpinid="Node-222-2" endpinid="Rail-221-outnod" pointList="712,140,712,152,696,152" />
+
+<item itemtype="Connector" uid="Connector-265" startpinid="Ground-223-Gnd" endpinid="CD4511-214-!LE" pointList="724,164,724,148,732,148" />
+
+<item itemtype="Connector" uid="Connector-266" startpinid="Seven Segment-213-pin_commona" endpinid="Ground-224-Gnd" pointList="880,156,880,176" />
+
+<item itemtype="Connector" uid="Connector-267" startpinid="Buffer-226-out" endpinid="And Gate-225-in0" pointList="620,168,648,168,648,172" />
+
+<item itemtype="Connector" uid="Connector-268" startpinid="Buffer-227-out" endpinid="And Gate-225-in2" pointList="620,188,648,188" />
+
+<item itemtype="Connector" uid="Connector-269" startpinid="Buffer-226-in0" endpinid="Node-228-1" pointList="588,168,564,168,564,100" />
+
+<item itemtype="Connector" uid="Connector-270" startpinid="CD4511-214-D0" endpinid="Node-228-0" pointList="732,100,564,100" />
+
+<item itemtype="Connector" uid="Connector-271" startpinid="Node-228-2" endpinid="Node-216-1" pointList="564,100,564,56" />
+
+<item itemtype="Connector" uid="Connector-272" startpinid="And Gate-225-in1" endpinid="Node-229-1" pointList="648,180,440,180,440,108" />
+
+<item itemtype="Connector" uid="Connector-273" startpinid="CD4511-214-D1" endpinid="Node-229-0" pointList="732,108,440,108" />
+
+<item itemtype="Connector" uid="Connector-274" startpinid="Node-229-2" endpinid="Node-218-1" pointList="440,108,440,40" />
+
+<item itemtype="Connector" uid="Connector-275" startpinid="Buffer-227-in0" endpinid="Node-230-1" pointList="588,188,340,188,340,116" />
+
+<item itemtype="Connector" uid="Connector-276" startpinid="CD4511-214-D2" endpinid="Node-230-0" pointList="732,116,340,116" />
+
+<item itemtype="Connector" uid="Connector-277" startpinid="Node-230-2" endpinid="Node-219-1" pointList="340,116,340,52" />
+
+<item itemtype="Connector" uid="Connector-278" startpinid="And Gate-225-in3" endpinid="Node-231-1" pointList="648,196,240,196,240,124" />
+
+<item itemtype="Connector" uid="Connector-279" startpinid="CD4511-214-D3" endpinid="Node-231-0" pointList="732,124,240,124" />
+
+<item itemtype="Connector" uid="Connector-280" startpinid="Node-231-2" endpinid="Node-220-1" pointList="240,124,240,16" />
+
+<item itemtype="Connector" uid="Connector-283" startpinid="FlipFlopJK-207-in3" endpinid="Node-232-0" pointList="220,48,220,76,320,76" />
+
+<item itemtype="Connector" uid="Connector-284" startpinid="Node-232-2" endpinid="FlipFlopJK-204-in3" pointList="320,76,320,44" />
+
+<item itemtype="Connector" uid="Connector-286" startpinid="Node-232-1" endpinid="Node-233-0" pointList="320,76,420,76" />
+
+<item itemtype="Connector" uid="Connector-287" startpinid="Node-233-2" endpinid="FlipFlopJK-180-in3" pointList="420,76,420,44" />
+
+<item itemtype="Connector" uid="Connector-288" startpinid="Node-234-1" endpinid="And Gate-225-out" pointList="536,76,680,76,680,184" />
+
+<item itemtype="Connector" uid="Connector-289" startpinid="Node-233-1" endpinid="Node-234-0" pointList="420,76,536,76" />
+
+<item itemtype="Connector" uid="Connector-290" startpinid="Node-234-2" endpinid="FlipFlopJK-197-in3" pointList="536,76,536,48" />
+
+</circuit>

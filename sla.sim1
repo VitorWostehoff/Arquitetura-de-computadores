@@ -1,0 +1,627 @@
+<circuit version="1.1.0-SR1" rev="2005" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" >
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-3" mainComp="false" Show_id="false" Show_Val="false" Pos="-312,808" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-3" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="false" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-4" mainComp="false" Show_id="false" Show_Val="false" Pos="-312,852" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-4" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="false" />
+
+<item itemtype="Led" CircId="Led-5" mainComp="false" Show_id="false" Show_Val="false" Pos="60,856" rotation="0" hflip="1" vflip="1" label="Led-5" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" Grounded="false" Threshold="2.4 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="And Gate" CircId="And Gate-7" mainComp="false" Show_id="false" Show_Val="false" Pos="-160,940" rotation="0" hflip="1" vflip="1" label="And Gate-7" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Num_Inputs="2" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Or Gate" CircId="Or Gate-8" mainComp="false" Show_id="false" Show_Val="false" Pos="148,996" rotation="0" hflip="1" vflip="1" label="Or Gate-8" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Num_Inputs="2 _Inputs" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Buffer" CircId="Buffer-9" mainComp="false" Show_id="false" Show_Val="false" Pos="-160,896" rotation="0" hflip="1" vflip="1" label="Buffer-9" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="true" Open_Collector="false" Tristate="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Or Gate" CircId="Or Gate-10" mainComp="false" Show_id="false" Show_Val="false" Pos="196,996" rotation="0" hflip="1" vflip="1" label="Or Gate-10" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Num_Inputs="2 _Inputs" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Buffer" CircId="Buffer-11" mainComp="false" Show_id="false" Show_Val="false" Pos="192,1024" rotation="0" hflip="1" vflip="1" label="Buffer-11" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="true" Open_Collector="false" Tristate="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="And Gate" CircId="And Gate-12" mainComp="false" Show_id="false" Show_Val="false" Pos="196,964" rotation="0" hflip="1" vflip="1" label="And Gate-12" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Num_Inputs="2" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Or Gate" CircId="Or Gate-13" mainComp="false" Show_id="false" Show_Val="false" Pos="-52,856" rotation="0" hflip="1" vflip="1" label="Or Gate-13" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Num_Inputs="2 _Inputs" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Buffer" CircId="Buffer-14" mainComp="false" Show_id="false" Show_Val="false" Pos="-148,808" rotation="0" hflip="1" vflip="1" label="Buffer-14" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="true" Open_Collector="false" Tristate="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Or Gate" CircId="Or Gate-15" mainComp="false" Show_id="false" Show_Val="false" Pos="200,912" rotation="0" hflip="1" vflip="1" label="Or Gate-15" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Num_Inputs="2 _Inputs" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="And Gate" CircId="And Gate-16" mainComp="false" Show_id="false" Show_Val="false" Pos="-100,832" rotation="0" hflip="1" vflip="1" label="And Gate-16" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Num_Inputs="2" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="And Gate" CircId="And Gate-17" mainComp="false" Show_id="false" Show_Val="false" Pos="-96,884" rotation="0" hflip="1" vflip="1" label="And Gate-17" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Num_Inputs="2" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Buffer" CircId="Buffer-18" mainComp="false" Show_id="false" Show_Val="false" Pos="196,940" rotation="0" hflip="1" vflip="1" label="Buffer-18" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="true" Open_Collector="false" Tristate="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="TextComponent" CircId="TextComponent-19" mainComp="false" Show_id="false" Show_Val="false" Pos="-384,800" rotation="0" hflip="1" vflip="1" label="TextComponent-19" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="true" Text="C  A&#xa;&#xa;&#xa;   B" />
+
+<item itemtype="Resistor" CircId="Resistor-22" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="4,856" rotation="0" hflip="1" vflip="1" label="Resistor-22" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="100 Ω" />
+
+<item itemtype="Ground" CircId="Ground-23" mainComp="false" Show_id="false" Show_Val="false" Pos="100,900" rotation="0" hflip="1" vflip="1" label="Ground-23" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="TextComponent" CircId="TextComponent-24" mainComp="false" Show_id="false" Show_Val="false" Pos="56,812" rotation="0" hflip="1" vflip="1" label="TextComponent-24" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="S" />
+
+<item itemtype="Led" CircId="Led-27" mainComp="false" Show_id="false" Show_Val="false" Pos="-380,780" rotation="0" hflip="1" vflip="1" label="Led-27" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" Grounded="false" Threshold="2.4 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Resistor" CircId="Resistor-28" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-116,940" rotation="0" hflip="1" vflip="1" label="Resistor-28" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="100 Ω" />
+
+<item itemtype="Ground" CircId="Ground-29" mainComp="false" Show_id="false" Show_Val="false" Pos="-324,780" rotation="270" hflip="1" vflip="1" label="Ground-29" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="TextComponent" CircId="TextComponent-30" mainComp="false" Show_id="false" Show_Val="false" Pos="-200,724" rotation="0" hflip="1" vflip="1" label="TextComponent-30" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="true" Text="MEIO SOMADOR" />
+
+<item itemtype="Or Gate" CircId="Or Gate-32" mainComp="false" Show_id="false" Show_Val="false" Pos="132,120" rotation="0" hflip="1" vflip="1" label="Or Gate-32" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Num_Inputs="2 _Inputs" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="TextComponent" CircId="TextComponent-33" mainComp="false" Show_id="false" Show_Val="false" Pos="-608,32" rotation="0" hflip="1" vflip="1" label="TextComponent-33" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="true" Text="C  &#xa;&#xa;A1  A0&#xa;&#xa;B1  A0&#xa;&#xa;&#x3D&#x3D&#x3D&#x3D&#x3D&#x3D&#xa;&#xa;S1  S0" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-34" mainComp="false" Show_id="false" Show_Val="false" Pos="-132,60" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-34" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="true" />
+
+<item itemtype="Ground" CircId="Ground-35" mainComp="false" Show_id="false" Show_Val="false" Pos="-212,36" rotation="270" hflip="1" vflip="1" label="Ground-35" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Led" CircId="Led-36" mainComp="false" Show_id="false" Show_Val="false" Pos="-376,36" rotation="0" hflip="1" vflip="1" label="Led-36" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" Grounded="false" Threshold="2.4 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-37" mainComp="false" Show_id="false" Show_Val="false" Pos="-132,104" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-37" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="true" />
+
+<item itemtype="And Gate" CircId="And Gate-38" mainComp="false" Show_id="false" Show_Val="false" Pos="20,192" rotation="0" hflip="1" vflip="1" label="And Gate-38" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Num_Inputs="2" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="And Gate" CircId="And Gate-39" mainComp="false" Show_id="false" Show_Val="false" Pos="84,136" rotation="0" hflip="1" vflip="1" label="And Gate-39" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Num_Inputs="2" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="TextComponent" CircId="TextComponent-40" mainComp="false" Show_id="false" Show_Val="false" Pos="240,76" rotation="0" hflip="1" vflip="1" label="TextComponent-40" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="S0" />
+
+<item itemtype="Ground" CircId="Ground-41" mainComp="false" Show_id="false" Show_Val="false" Pos="284,164" rotation="0" hflip="1" vflip="1" label="Ground-41" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Resistor" CircId="Resistor-42" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="188,120" rotation="0" hflip="1" vflip="1" label="Resistor-42" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="100 Ω" />
+
+<item itemtype="Led" CircId="Led-45" mainComp="false" Show_id="false" Show_Val="false" Pos="244,120" rotation="0" hflip="1" vflip="1" label="Led-45" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" Grounded="false" Threshold="2.4 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Buffer" CircId="Buffer-46" mainComp="false" Show_id="false" Show_Val="false" Pos="32,60" rotation="0" hflip="1" vflip="1" label="Buffer-46" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="true" Open_Collector="false" Tristate="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="And Gate" CircId="And Gate-47" mainComp="false" Show_id="false" Show_Val="false" Pos="80,84" rotation="0" hflip="1" vflip="1" label="And Gate-47" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Num_Inputs="2" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Buffer" CircId="Buffer-49" mainComp="false" Show_id="false" Show_Val="false" Pos="20,148" rotation="0" hflip="1" vflip="1" label="Buffer-49" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="true" Open_Collector="false" Tristate="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Resistor" CircId="Resistor-51" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="104,192" rotation="0" hflip="1" vflip="1" label="Resistor-51" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="100 Ω" />
+
+<item itemtype="TextComponent" CircId="TextComponent-52" mainComp="false" Show_id="false" Show_Val="false" Pos="-384,-4" rotation="0" hflip="1" vflip="1" label="TextComponent-52" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="C" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-53" mainComp="false" Show_id="false" Show_Val="false" Pos="-376,68" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-53" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="true" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-54" mainComp="false" Show_id="false" Show_Val="false" Pos="-376,112" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-54" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="false" />
+
+<item itemtype="Led" CircId="Led-55" mainComp="false" Show_id="false" Show_Val="false" Pos="-404,192" rotation="0" hflip="1" vflip="1" label="Led-55" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" Grounded="false" Threshold="2.4 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="TextComponent" CircId="TextComponent-56" mainComp="false" Show_id="false" Show_Val="false" Pos="-408,152" rotation="0" hflip="1" vflip="1" label="TextComponent-56" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="S1" />
+
+<item itemtype="And Gate" CircId="And Gate-57" mainComp="false" Show_id="false" Show_Val="false" Pos="-188,180" rotation="0" hflip="1" vflip="1" label="And Gate-57" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Num_Inputs="3" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="And Gate" CircId="And Gate-58" mainComp="false" Show_id="false" Show_Val="false" Pos="-132,236" rotation="0" hflip="1" vflip="1" label="And Gate-58" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Num_Inputs="3" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="And Gate" CircId="And Gate-59" mainComp="false" Show_id="false" Show_Val="false" Pos="-132,332" rotation="0" hflip="1" vflip="1" label="And Gate-59" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Num_Inputs="3" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="And Gate" CircId="And Gate-60" mainComp="false" Show_id="false" Show_Val="false" Pos="-132,280" rotation="0" hflip="1" vflip="1" label="And Gate-60" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Num_Inputs="3" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Buffer" CircId="Buffer-61" mainComp="false" Show_id="false" Show_Val="false" Pos="-240,172" rotation="0" hflip="1" vflip="1" label="Buffer-61" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="true" Open_Collector="false" Tristate="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Buffer" CircId="Buffer-62" mainComp="false" Show_id="false" Show_Val="false" Pos="-240,188" rotation="0" hflip="1" vflip="1" label="Buffer-62" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="true" Open_Collector="false" Tristate="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Buffer" CircId="Buffer-65" mainComp="false" Show_id="false" Show_Val="false" Pos="-176,236" rotation="0" hflip="1" vflip="1" label="Buffer-65" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="true" Open_Collector="false" Tristate="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Buffer" CircId="Buffer-67" mainComp="false" Show_id="false" Show_Val="false" Pos="-180,280" rotation="0" hflip="1" vflip="1" label="Buffer-67" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="true" Open_Collector="false" Tristate="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Buffer" CircId="Buffer-68" mainComp="false" Show_id="false" Show_Val="false" Pos="-180,292" rotation="0" hflip="1" vflip="1" label="Buffer-68" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="true" Open_Collector="false" Tristate="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Or Gate" CircId="Or Gate-81" mainComp="false" Show_id="false" Show_Val="false" Pos="-28,264" rotation="0" hflip="1" vflip="1" label="Or Gate-81" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Num_Inputs="4 _Inputs" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Resistor" CircId="Resistor-82" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="24,264" rotation="0" hflip="1" vflip="1" label="Resistor-82" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="100 Ω" />
+
+<item itemtype="Ground" CircId="Ground-83" mainComp="false" Show_id="false" Show_Val="false" Pos="-372,240" rotation="360" hflip="1" vflip="1" label="Ground-83" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="TextComponent" CircId="TextComponent-84" mainComp="false" Show_id="false" Show_Val="false" Pos="-440,64" rotation="0" hflip="1" vflip="1" label="TextComponent-84" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="A1&#xa;&#xa;&#xa;B1" />
+
+<item itemtype="TextComponent" CircId="TextComponent-85" mainComp="false" Show_id="false" Show_Val="false" Pos="-192,52" rotation="0" hflip="1" vflip="1" label="TextComponent-85" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="A0&#xa;&#xa;&#xa;B0" />
+
+<item itemtype="Buffer" CircId="Buffer-86" mainComp="false" Show_id="false" Show_Val="false" Pos="208,-628" rotation="0" hflip="1" vflip="1" label="Buffer-86" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="true" Open_Collector="false" Tristate="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Led" CircId="Led-87" mainComp="false" Show_id="false" Show_Val="false" Pos="432,-604" rotation="0" hflip="1" vflip="1" label="Led-87" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" Grounded="false" Threshold="2.4 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Ground" CircId="Ground-88" mainComp="false" Show_id="false" Show_Val="false" Pos="468,-464" rotation="360" hflip="1" vflip="1" label="Ground-88" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="TextComponent" CircId="TextComponent-90" mainComp="false" Show_id="false" Show_Val="false" Pos="528,-704" rotation="0" hflip="1" vflip="1" label="TextComponent-90" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="true" Text="C1  C  &#xa;&#xa;    A1  A0&#xa;&#xa;    B1  A0&#xa;&#xa;&#x3D&#x3D&#x3D&#x3D&#x3D&#x3D&#x3D&#x3D&#x3D&#x3D&#x3D&#xa;&#xa;    S1  S0" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-91" mainComp="false" Show_id="false" Show_Val="false" Pos="-208,-708" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-91" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="false" />
+
+<item itemtype="Buffer" CircId="Buffer-92" mainComp="false" Show_id="false" Show_Val="false" Pos="12,-540" rotation="0" hflip="1" vflip="1" label="Buffer-92" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="true" Open_Collector="false" Tristate="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Resistor" CircId="Resistor-93" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="292,-584" rotation="0" hflip="1" vflip="1" label="Resistor-93" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="100 Ω" />
+
+<item itemtype="Buffer" CircId="Buffer-96" mainComp="false" Show_id="false" Show_Val="false" Pos="-52,-588" rotation="0" hflip="1" vflip="1" label="Buffer-96" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="true" Open_Collector="false" Tristate="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="TextComponent" CircId="TextComponent-97" mainComp="false" Show_id="false" Show_Val="false" Pos="424,-644" rotation="0" hflip="1" vflip="1" label="TextComponent-97" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="C" />
+
+<item itemtype="And Gate" CircId="And Gate-99" mainComp="false" Show_id="false" Show_Val="false" Pos="0,-596" rotation="0" hflip="1" vflip="1" label="And Gate-99" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Num_Inputs="3" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Led" CircId="Led-100" mainComp="false" Show_id="false" Show_Val="false" Pos="500,-508" rotation="0" hflip="1" vflip="1" label="Led-100" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" Grounded="false" Threshold="2.4 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="And Gate" CircId="And Gate-101" mainComp="false" Show_id="false" Show_Val="false" Pos="56,-496" rotation="0" hflip="1" vflip="1" label="And Gate-101" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Num_Inputs="3" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="And Gate" CircId="And Gate-104" mainComp="false" Show_id="false" Show_Val="false" Pos="56,-444" rotation="0" hflip="1" vflip="1" label="And Gate-104" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Num_Inputs="3" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Buffer" CircId="Buffer-105" mainComp="false" Show_id="false" Show_Val="false" Pos="8,-484" rotation="0" hflip="1" vflip="1" label="Buffer-105" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="true" Open_Collector="false" Tristate="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Resistor" CircId="Resistor-106" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="212,-512" rotation="0" hflip="1" vflip="1" label="Resistor-106" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="100 Ω" />
+
+<item itemtype="TextComponent" CircId="TextComponent-107" mainComp="false" Show_id="false" Show_Val="false" Pos="-4,-724" rotation="0" hflip="1" vflip="1" label="TextComponent-107" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="A0&#xa;&#xa;&#xa;B0" />
+
+<item itemtype="Or Gate" CircId="Or Gate-108" mainComp="false" Show_id="false" Show_Val="false" Pos="320,-656" rotation="0" hflip="1" vflip="1" label="Or Gate-108" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Num_Inputs="2 _Inputs" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="TextComponent" CircId="TextComponent-109" mainComp="false" Show_id="false" Show_Val="false" Pos="-272,-712" rotation="0" hflip="1" vflip="1" label="TextComponent-109" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="A1&#xa;&#xa;&#xa;B1" />
+
+<item itemtype="And Gate" CircId="And Gate-112" mainComp="false" Show_id="false" Show_Val="false" Pos="56,-540" rotation="0" hflip="1" vflip="1" label="And Gate-112" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Num_Inputs="3" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-113" mainComp="false" Show_id="false" Show_Val="false" Pos="56,-716" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-113" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="true" />
+
+<item itemtype="And Gate" CircId="And Gate-114" mainComp="false" Show_id="false" Show_Val="false" Pos="268,-692" rotation="0" hflip="1" vflip="1" label="And Gate-114" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Num_Inputs="2" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Buffer" CircId="Buffer-115" mainComp="false" Show_id="false" Show_Val="false" Pos="220,-716" rotation="0" hflip="1" vflip="1" label="Buffer-115" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="true" Open_Collector="false" Tristate="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Ground" CircId="Ground-117" mainComp="false" Show_id="false" Show_Val="false" Pos="472,-604" rotation="270" hflip="1" vflip="1" label="Ground-117" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Ground" CircId="Ground-119" mainComp="false" Show_id="false" Show_Val="false" Pos="540,-464" rotation="0" hflip="1" vflip="1" label="Ground-119" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Resistor" CircId="Resistor-120" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="396,-704" rotation="0" hflip="1" vflip="1" label="Resistor-120" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="100 Ω" />
+
+<item itemtype="And Gate" CircId="And Gate-121" mainComp="false" Show_id="false" Show_Val="false" Pos="272,-640" rotation="0" hflip="1" vflip="1" label="And Gate-121" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Num_Inputs="2" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="TextComponent" CircId="TextComponent-123" mainComp="false" Show_id="false" Show_Val="false" Pos="428,-552" rotation="0" hflip="1" vflip="1" label="TextComponent-123" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="S1" />
+
+<item itemtype="Buffer" CircId="Buffer-124" mainComp="false" Show_id="false" Show_Val="false" Pos="-52,-604" rotation="0" hflip="1" vflip="1" label="Buffer-124" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="true" Open_Collector="false" Tristate="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="And Gate" CircId="And Gate-125" mainComp="false" Show_id="false" Show_Val="false" Pos="208,-584" rotation="0" hflip="1" vflip="1" label="And Gate-125" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Num_Inputs="2" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="TextComponent" CircId="TextComponent-126" mainComp="false" Show_id="false" Show_Val="false" Pos="496,-552" rotation="0" hflip="1" vflip="1" label="TextComponent-126" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="S0" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-128" mainComp="false" Show_id="false" Show_Val="false" Pos="-208,-664" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-128" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="true" />
+
+<item itemtype="Led" CircId="Led-129" mainComp="false" Show_id="false" Show_Val="false" Pos="436,-512" rotation="0" hflip="1" vflip="1" label="Led-129" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" Grounded="false" Threshold="2.4 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Or Gate" CircId="Or Gate-130" mainComp="false" Show_id="false" Show_Val="false" Pos="160,-512" rotation="0" hflip="1" vflip="1" label="Or Gate-130" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Num_Inputs="4 _Inputs" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Buffer" CircId="Buffer-133" mainComp="false" Show_id="false" Show_Val="false" Pos="8,-496" rotation="0" hflip="1" vflip="1" label="Buffer-133" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="true" Open_Collector="false" Tristate="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-134" mainComp="false" Show_id="false" Show_Val="false" Pos="56,-672" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-134" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="false" />
+
+<item itemtype="And Gate" CircId="And Gate-135" mainComp="false" Show_id="false" Show_Val="false" Pos="52,-364" rotation="0" hflip="1" vflip="1" label="And Gate-135" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Num_Inputs="3" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="And Gate" CircId="And Gate-136" mainComp="false" Show_id="false" Show_Val="false" Pos="52,-324" rotation="0" hflip="1" vflip="1" label="And Gate-136" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Num_Inputs="3" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="And Gate" CircId="And Gate-137" mainComp="false" Show_id="false" Show_Val="false" Pos="52,-260" rotation="0" hflip="1" vflip="1" label="And Gate-137" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Num_Inputs="3" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="And Gate" CircId="And Gate-138" mainComp="false" Show_id="false" Show_Val="false" Pos="52,-292" rotation="0" hflip="1" vflip="1" label="And Gate-138" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Num_Inputs="3" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Buffer" CircId="Buffer-139" mainComp="false" Show_id="false" Show_Val="false" Pos="8,-376" rotation="0" hflip="1" vflip="1" label="Buffer-139" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="true" Open_Collector="false" Tristate="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Buffer" CircId="Buffer-140" mainComp="false" Show_id="false" Show_Val="false" Pos="8,-284" rotation="0" hflip="1" vflip="1" label="Buffer-140" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="true" Open_Collector="false" Tristate="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Buffer" CircId="Buffer-141" mainComp="false" Show_id="false" Show_Val="false" Pos="8,-324" rotation="0" hflip="1" vflip="1" label="Buffer-141" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="true" Open_Collector="false" Tristate="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Or Gate" CircId="Or Gate-154" mainComp="false" Show_id="false" Show_Val="false" Pos="132,-316" rotation="0" hflip="1" vflip="1" label="Or Gate-154" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Num_Inputs="4 _Inputs" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="TextComponent" CircId="TextComponent-155" mainComp="false" Show_id="false" Show_Val="false" Pos="144,-360" rotation="0" hflip="1" vflip="1" label="TextComponent-155" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="C1" />
+
+<item itemtype="Led" CircId="Led-156" mainComp="false" Show_id="false" Show_Val="false" Pos="372,-604" rotation="0" hflip="1" vflip="1" label="Led-156" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" Grounded="false" Threshold="2.4 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Ground" CircId="Ground-160" mainComp="false" Show_id="false" Show_Val="false" Pos="412,-560" rotation="0" hflip="1" vflip="1" label="Ground-160" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Resistor" CircId="Resistor-161" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="196,-316" rotation="0" hflip="1" vflip="1" label="Resistor-161" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="100 Ω" />
+
+<item itemtype="TextComponent" CircId="TextComponent-162" mainComp="false" Show_id="false" Show_Val="false" Pos="364,-644" rotation="0" hflip="1" vflip="1" label="TextComponent-162" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="C1" />
+
+<item itemtype="Node" CircId="Node-20" mainComp="false" Pos="-184,808" />
+
+<item itemtype="Node" CircId="Node-21" mainComp="false" Pos="-284,852" />
+
+<item itemtype="Node" CircId="Node-25" mainComp="false" Pos="-268,808" />
+
+<item itemtype="Node" CircId="Node-26" mainComp="false" Pos="-272,852" />
+
+<item itemtype="Node" CircId="Node-43" mainComp="false" Pos="-104,104" />
+
+<item itemtype="Node" CircId="Node-44" mainComp="false" Pos="-92,104" />
+
+<item itemtype="Node" CircId="Node-48" mainComp="false" Pos="-88,60" />
+
+<item itemtype="Node" CircId="Node-50" mainComp="false" Pos="-4,60" />
+
+<item itemtype="Node" CircId="Node-69" mainComp="false" Pos="60,192" />
+
+<item itemtype="Node" CircId="Node-70" mainComp="false" Pos="-316,68" />
+
+<item itemtype="Node" CircId="Node-71" mainComp="false" Pos="-196,216" />
+
+<item itemtype="Node" CircId="Node-72" mainComp="false" Pos="-332,188" />
+
+<item itemtype="Node" CircId="Node-73" mainComp="false" Pos="-300,68" />
+
+<item itemtype="Node" CircId="Node-75" mainComp="false" Pos="-324,188" />
+
+<item itemtype="Node" CircId="Node-77" mainComp="false" Pos="-208,216" />
+
+<item itemtype="Node" CircId="Node-78" mainComp="false" Pos="-284,68" />
+
+<item itemtype="Node" CircId="Node-79" mainComp="false" Pos="-340,188" />
+
+<item itemtype="Node" CircId="Node-80" mainComp="false" Pos="-160,216" />
+
+<item itemtype="Node" CircId="Node-89" mainComp="false" Pos="28,-560" />
+
+<item itemtype="Node" CircId="Node-94" mainComp="false" Pos="-128,-708" />
+
+<item itemtype="Node" CircId="Node-95" mainComp="false" Pos="84,-672" />
+
+<item itemtype="Node" CircId="Node-98" mainComp="false" Pos="-20,-560" />
+
+<item itemtype="Node" CircId="Node-102" mainComp="false" Pos="-152,-588" />
+
+<item itemtype="Node" CircId="Node-103" mainComp="false" Pos="184,-716" />
+
+<item itemtype="Node" CircId="Node-110" mainComp="false" Pos="-96,-708" />
+
+<item itemtype="Node" CircId="Node-111" mainComp="false" Pos="248,-584" />
+
+<item itemtype="Node" CircId="Node-116" mainComp="false" Pos="-144,-588" />
+
+<item itemtype="Node" CircId="Node-118" mainComp="false" Pos="96,-672" />
+
+<item itemtype="Node" CircId="Node-122" mainComp="false" Pos="-8,-560" />
+
+<item itemtype="Node" CircId="Node-127" mainComp="false" Pos="-136,-588" />
+
+<item itemtype="Node" CircId="Node-131" mainComp="false" Pos="100,-716" />
+
+<item itemtype="Node" CircId="Node-132" mainComp="false" Pos="-112,-708" />
+
+<item itemtype="Node" CircId="Node-142" mainComp="false" Pos="-144,-708" />
+
+<item itemtype="Node" CircId="Node-143" mainComp="false" Pos="-160,-664" />
+
+<item itemtype="Node" CircId="Node-144" mainComp="false" Pos="-84,-804" />
+
+<item itemtype="Node" CircId="Node-145" mainComp="false" Pos="-160,-708" />
+
+<item itemtype="Node" CircId="Node-146" mainComp="false" Pos="-168,-664" />
+
+<item itemtype="Node" CircId="Node-147" mainComp="false" Pos="-128,-804" />
+
+<item itemtype="Node" CircId="Node-148" mainComp="false" Pos="-152,-708" />
+
+<item itemtype="Node" CircId="Node-149" mainComp="false" Pos="-176,-664" />
+
+<item itemtype="Node" CircId="Node-150" mainComp="false" Pos="-108,-804" />
+
+<item itemtype="Node" CircId="Node-151" mainComp="false" Pos="-176,-708" />
+
+<item itemtype="Node" CircId="Node-152" mainComp="false" Pos="-184,-664" />
+
+<item itemtype="Node" CircId="Node-153" mainComp="false" Pos="-140,-804" />
+
+<item itemtype="Connector" uid="Connector-2" startpinid="Buffer-14-out" endpinid="And Gate-16-in0" pointList="-132,808,-116,808,-116,828" />
+
+<item itemtype="Connector" uid="Connector-4" startpinid="Node-20-1" endpinid="And Gate-17-in0" pointList="-184,808,-184,880,-112,880" />
+
+<item itemtype="Connector" uid="Connector-6" startpinid="Node-20-2" endpinid="Buffer-14-in0" pointList="-184,808,-164,808" />
+
+<item itemtype="Connector" uid="Connector-7" startpinid="Node-21-1" endpinid="Buffer-9-in0" pointList="-284,852,-284,896,-176,896" />
+
+<item itemtype="Connector" uid="Connector-8" startpinid="Fixed Voltage-4-outnod" endpinid="Node-21-0" pointList="-296,852,-284,852" />
+
+<item itemtype="Connector" uid="Connector-10" startpinid="Buffer-9-out" endpinid="And Gate-17-in1" pointList="-144,896,-112,896,-112,888" />
+
+<item itemtype="Connector" uid="Connector-11" startpinid="And Gate-16-out" endpinid="Or Gate-13-in0" pointList="-84,832,-68,832,-68,852" />
+
+<item itemtype="Connector" uid="Connector-12" startpinid="And Gate-17-out" endpinid="Or Gate-13-in1" pointList="-80,884,-68,884,-68,860" />
+
+<item itemtype="Connector" uid="Connector-13" startpinid="Or Gate-13-out" endpinid="Resistor-22-lPin" pointList="-36,856,-12,856" />
+
+<item itemtype="Connector" uid="Connector-14" startpinid="Resistor-22-rPin" endpinid="Led-5-lPin" pointList="20,856,44,856" />
+
+<item itemtype="Connector" uid="Connector-15" startpinid="Led-5-rPin" endpinid="Ground-23-Gnd" pointList="76,856,100,856,100,884" />
+
+<item itemtype="Connector" uid="Connector-16" startpinid="And Gate-7-in0" endpinid="Node-25-1" pointList="-176,936,-268,936,-268,808" />
+
+<item itemtype="Connector" uid="Connector-17" startpinid="Fixed Voltage-3-outnod" endpinid="Node-25-0" pointList="-296,808,-268,808" />
+
+<item itemtype="Connector" uid="Connector-18" startpinid="Node-25-2" endpinid="Node-20-0" pointList="-268,808,-184,808" />
+
+<item itemtype="Connector" uid="Connector-19" startpinid="Node-26-1" endpinid="And Gate-7-in1" pointList="-272,852,-272,944,-176,944" />
+
+<item itemtype="Connector" uid="Connector-20" startpinid="Node-21-2" endpinid="Node-26-0" pointList="-284,852,-272,852" />
+
+<item itemtype="Connector" uid="Connector-21" startpinid="Node-26-2" endpinid="And Gate-16-in1" pointList="-272,852,-116,852,-116,836" />
+
+<item itemtype="Connector" uid="Connector-22" startpinid="And Gate-7-out" endpinid="Resistor-28-lPin" pointList="-144,940,-132,940" />
+
+<item itemtype="Connector" uid="Connector-23" startpinid="Resistor-28-rPin" endpinid="Led-27-lPin" pointList="-100,940,-100,964,-420,964,-420,780,-396,780" />
+
+<item itemtype="Connector" uid="Connector-24" startpinid="Led-27-rPin" endpinid="Ground-29-Gnd" pointList="-364,780,-340,780" />
+
+<item itemtype="Connector" uid="Connector-25" startpinid="Node-50-2" endpinid="Buffer-46-in0" pointList="-4,60,16,60" />
+
+<item itemtype="Connector" uid="Connector-26" startpinid="Node-44-2" endpinid="And Gate-47-in1" pointList="-92,104,64,104,64,88" />
+
+<item itemtype="Connector" uid="Connector-27" startpinid="And Gate-39-out" endpinid="Or Gate-32-in1" pointList="100,136,116,136,116,124" />
+
+<item itemtype="Connector" uid="Connector-28" startpinid="And Gate-38-in0" endpinid="Node-48-1" pointList="4,188,-88,188,-88,60" />
+
+<item itemtype="Connector" uid="Connector-30" startpinid="Node-48-2" endpinid="Node-50-0" pointList="-88,60,-4,60" />
+
+<item itemtype="Connector" uid="Connector-31" startpinid="Node-43-1" endpinid="Buffer-49-in0" pointList="-104,104,-104,148,4,148" />
+
+<item itemtype="Connector" uid="Connector-33" startpinid="Buffer-49-out" endpinid="And Gate-39-in1" pointList="36,148,68,148,68,140" />
+
+<item itemtype="Connector" uid="Connector-34" startpinid="Buffer-46-out" endpinid="And Gate-47-in0" pointList="48,60,64,60,64,80" />
+
+<item itemtype="Connector" uid="Connector-35" startpinid="Led-45-rPin" endpinid="Ground-41-Gnd" pointList="260,120,284,120,284,148" />
+
+<item itemtype="Connector" uid="Connector-36" startpinid="Node-50-1" endpinid="And Gate-39-in0" pointList="-4,60,-4,132,68,132" />
+
+<item itemtype="Connector" uid="Connector-37" startpinid="Node-43-2" endpinid="Node-44-0" pointList="-104,104,-92,104" />
+
+<item itemtype="Connector" uid="Connector-38" startpinid="Fixed Voltage-34-outnod" endpinid="Node-48-0" pointList="-116,60,-88,60" />
+
+<item itemtype="Connector" uid="Connector-39" startpinid="Node-44-1" endpinid="And Gate-38-in1" pointList="-92,104,-92,196,4,196" />
+
+<item itemtype="Connector" uid="Connector-40" startpinid="Led-36-rPin" endpinid="Ground-35-Gnd" pointList="-360,36,-228,36" />
+
+<item itemtype="Connector" uid="Connector-41" startpinid="Or Gate-32-out" endpinid="Resistor-42-lPin" pointList="148,120,172,120" />
+
+<item itemtype="Connector" uid="Connector-42" startpinid="Resistor-42-rPin" endpinid="Led-45-lPin" pointList="204,120,228,120" />
+
+<item itemtype="Connector" uid="Connector-43" startpinid="Fixed Voltage-37-outnod" endpinid="Node-43-0" pointList="-116,104,-104,104" />
+
+<item itemtype="Connector" uid="Connector-44" startpinid="And Gate-47-out" endpinid="Or Gate-32-in0" pointList="96,84,116,84,116,116" />
+
+<item itemtype="Connector" uid="Connector-46" startpinid="Buffer-61-out" endpinid="And Gate-57-in0" pointList="-224,172,-204,172" />
+
+<item itemtype="Connector" uid="Connector-47" startpinid="Buffer-62-out" endpinid="And Gate-57-in1" pointList="-224,188,-224,180,-204,180" />
+
+<item itemtype="Connector" uid="Connector-49" startpinid="Led-36-lPin" endpinid="Resistor-51-rPin" pointList="-392,36,-392,-28,156,-28,156,192,120,192" />
+
+<item itemtype="Connector" uid="Connector-51" startpinid="And Gate-38-out" endpinid="Node-69-0" pointList="36,192,60,192" />
+
+<item itemtype="Connector" uid="Connector-52" startpinid="Node-69-2" endpinid="Resistor-51-lPin" pointList="60,192,88,192" />
+
+<item itemtype="Connector" uid="Connector-53" startpinid="And Gate-58-in0" endpinid="Node-70-1" pointList="-148,228,-316,228,-316,68" />
+
+<item itemtype="Connector" uid="Connector-55" startpinid="Node-70-2" endpinid="Fixed Voltage-53-outnod" pointList="-316,68,-360,68" />
+
+<item itemtype="Connector" uid="Connector-56" startpinid="And Gate-58-in1" endpinid="Buffer-65-out" pointList="-148,236,-160,236" />
+
+<item itemtype="Connector" uid="Connector-57" startpinid="Buffer-65-in0" endpinid="Node-71-1" pointList="-192,236,-192,216,-196,216" />
+
+<item itemtype="Connector" uid="Connector-60" startpinid="And Gate-58-in2" endpinid="Node-72-1" pointList="-148,244,-332,244,-332,188" />
+
+<item itemtype="Connector" uid="Connector-66" startpinid="Node-73-2" endpinid="Node-70-0" pointList="-300,68,-316,68" />
+
+<item itemtype="Connector" uid="Connector-64" startpinid="And Gate-60-in0" endpinid="Node-73-1" pointList="-148,272,-300,272,-300,68" />
+
+<item itemtype="Connector" uid="Connector-71" startpinid="Buffer-67-out" endpinid="And Gate-60-in1" pointList="-164,280,-148,280" />
+
+<item itemtype="Connector" uid="Connector-72" startpinid="Buffer-67-in0" endpinid="Node-75-1" pointList="-196,280,-324,280,-324,188" />
+
+<item itemtype="Connector" uid="Connector-73" startpinid="Buffer-62-in0" endpinid="Node-75-0" pointList="-256,188,-324,188" />
+
+<item itemtype="Connector" uid="Connector-74" startpinid="Node-75-2" endpinid="Node-72-0" pointList="-324,188,-332,188" />
+
+<item itemtype="Connector" uid="Connector-78" startpinid="Buffer-68-in0" endpinid="Node-77-1" pointList="-196,292,-208,292,-208,216" />
+
+<item itemtype="Connector" uid="Connector-79" startpinid="Node-71-2" endpinid="Node-77-0" pointList="-196,216,-208,216" />
+
+<item itemtype="Connector" uid="Connector-80" startpinid="Node-77-2" endpinid="And Gate-57-in2" pointList="-208,216,-208,188,-204,188" />
+
+<item itemtype="Connector" uid="Connector-81" startpinid="Buffer-68-out" endpinid="And Gate-60-in2" pointList="-164,292,-148,292,-148,288" />
+
+<item itemtype="Connector" uid="Connector-82" startpinid="And Gate-59-in0" endpinid="Node-78-1" pointList="-148,324,-284,324,-284,68" />
+
+<item itemtype="Connector" uid="Connector-83" startpinid="Buffer-61-in0" endpinid="Node-78-0" pointList="-256,172,-256,68,-284,68" />
+
+<item itemtype="Connector" uid="Connector-84" startpinid="Node-78-2" endpinid="Node-73-0" pointList="-284,68,-300,68" />
+
+<item itemtype="Connector" uid="Connector-85" startpinid="And Gate-59-in1" endpinid="Node-79-1" pointList="-148,332,-340,332,-340,188" />
+
+<item itemtype="Connector" uid="Connector-86" startpinid="Node-72-2" endpinid="Node-79-0" pointList="-332,188,-340,188" />
+
+<item itemtype="Connector" uid="Connector-87" startpinid="Node-79-2" endpinid="Fixed Voltage-54-outnod" pointList="-340,188,-340,112,-360,112" />
+
+<item itemtype="Connector" uid="Connector-88" startpinid="And Gate-59-in2" endpinid="Node-80-1" pointList="-148,340,-160,340,-160,216" />
+
+<item itemtype="Connector" uid="Connector-89" startpinid="Node-69-1" endpinid="Node-80-0" pointList="60,192,60,216,-160,216" />
+
+<item itemtype="Connector" uid="Connector-90" startpinid="Node-80-2" endpinid="Node-71-0" pointList="-160,216,-196,216" />
+
+<item itemtype="Connector" uid="Connector-91" startpinid="And Gate-59-out" endpinid="Or Gate-81-in3" pointList="-116,332,-44,332,-44,276" />
+
+<item itemtype="Connector" uid="Connector-92" startpinid="And Gate-60-out" endpinid="Or Gate-81-in2" pointList="-116,280,-60,280,-60,268,-44,268" />
+
+<item itemtype="Connector" uid="Connector-93" startpinid="And Gate-58-out" endpinid="Or Gate-81-in1" pointList="-116,236,-84,236,-84,260,-44,260" />
+
+<item itemtype="Connector" uid="Connector-94" startpinid="And Gate-57-out" endpinid="Or Gate-81-in0" pointList="-172,180,-104,180,-104,228,-64,228,-64,252,-44,252" />
+
+<item itemtype="Connector" uid="Connector-95" startpinid="Or Gate-81-out" endpinid="Resistor-82-lPin" pointList="-12,264,8,264" />
+
+<item itemtype="Connector" uid="Connector-96" startpinid="Resistor-82-rPin" endpinid="Led-55-lPin" pointList="40,264,40,360,-420,360,-420,192" />
+
+<item itemtype="Connector" uid="Connector-97" startpinid="Led-55-rPin" endpinid="Ground-83-Gnd" pointList="-388,192,-372,192,-372,224" />
+
+<item itemtype="Connector" uid="Connector-98" startpinid="Buffer-124-out" endpinid="And Gate-99-in0" pointList="-36,-604,-16,-604" />
+
+<item itemtype="Connector" uid="Connector-100" startpinid="And Gate-121-out" endpinid="Or Gate-108-in1" pointList="288,-640,304,-640,304,-652" />
+
+<item itemtype="Connector" uid="Connector-102" startpinid="Or Gate-130-out" endpinid="Resistor-106-lPin" pointList="176,-512,196,-512" />
+
+<item itemtype="Connector" uid="Connector-103" startpinid="And Gate-104-in0" endpinid="Node-110-1" pointList="40,-452,-96,-452,-96,-708" />
+
+<item itemtype="Connector" uid="Connector-104" startpinid="Node-111-2" endpinid="Resistor-93-lPin" pointList="248,-584,276,-584" />
+
+<item itemtype="Connector" uid="Connector-105" startpinid="Buffer-92-in0" endpinid="Node-122-1" pointList="-4,-540,-4,-560,-8,-560" />
+
+<item itemtype="Connector" uid="Connector-106" startpinid="Buffer-96-out" endpinid="And Gate-99-in1" pointList="-36,-588,-36,-596,-16,-596" />
+
+<item itemtype="Connector" uid="Connector-107" startpinid="Fixed Voltage-134-outnod" endpinid="Node-95-0" pointList="72,-672,84,-672" />
+
+<item itemtype="Connector" uid="Connector-108" startpinid="Buffer-124-in0" endpinid="Node-110-0" pointList="-68,-604,-68,-708,-96,-708" />
+
+<item itemtype="Connector" uid="Connector-109" startpinid="And Gate-104-out" endpinid="Or Gate-130-in3" pointList="72,-444,144,-444,144,-500" />
+
+<item itemtype="Connector" uid="Connector-110" startpinid="And Gate-112-in1" endpinid="Buffer-92-out" pointList="40,-540,28,-540" />
+
+<item itemtype="Connector" uid="Connector-111" startpinid="Fixed Voltage-113-outnod" endpinid="Node-131-0" pointList="72,-716,100,-716" />
+
+<item itemtype="Connector" uid="Connector-112" startpinid="And Gate-114-out" endpinid="Or Gate-108-in0" pointList="284,-692,304,-692,304,-660" />
+
+<item itemtype="Connector" uid="Connector-114" startpinid="And Gate-101-out" endpinid="Or Gate-130-in2" pointList="72,-496,128,-496,128,-508,144,-508" />
+
+<item itemtype="Connector" uid="Connector-115" startpinid="Led-100-rPin" endpinid="Ground-119-Gnd" pointList="516,-508,540,-508,540,-480" />
+
+<item itemtype="Connector" uid="Connector-116" startpinid="Node-131-2" endpinid="Node-103-0" pointList="100,-716,184,-716" />
+
+<item itemtype="Connector" uid="Connector-117" startpinid="And Gate-104-in2" endpinid="Node-89-1" pointList="40,-436,28,-436,28,-560" />
+
+<item itemtype="Connector" uid="Connector-118" startpinid="Led-129-rPin" endpinid="Ground-88-Gnd" pointList="452,-512,468,-512,468,-480" />
+
+<item itemtype="Connector" uid="Connector-119" startpinid="Node-95-1" endpinid="Buffer-86-in0" pointList="84,-672,84,-628,192,-628" />
+
+<item itemtype="Connector" uid="Connector-120" startpinid="Buffer-115-out" endpinid="And Gate-114-in0" pointList="236,-716,252,-716,252,-696" />
+
+<item itemtype="Connector" uid="Connector-121" startpinid="And Gate-125-in0" endpinid="Node-131-1" pointList="192,-588,100,-588,100,-716" />
+
+<item itemtype="Connector" uid="Connector-122" startpinid="Buffer-86-out" endpinid="And Gate-121-in1" pointList="224,-628,256,-628,256,-636" />
+
+<item itemtype="Connector" uid="Connector-123" startpinid="And Gate-99-out" endpinid="Or Gate-130-in0" pointList="16,-596,84,-596,84,-548,124,-548,124,-524,144,-524" />
+
+<item itemtype="Connector" uid="Connector-124" startpinid="Buffer-133-out" endpinid="And Gate-101-in1" pointList="24,-496,40,-496" />
+
+<item itemtype="Connector" uid="Connector-125" startpinid="And Gate-112-in2" endpinid="Node-116-1" pointList="40,-532,-144,-532,-144,-588" />
+
+<item itemtype="Connector" uid="Connector-126" startpinid="Node-98-2" endpinid="And Gate-99-in2" pointList="-20,-560,-20,-588,-16,-588" />
+
+<item itemtype="Connector" uid="Connector-127" startpinid="Node-118-2" endpinid="And Gate-114-in1" pointList="96,-672,252,-672,252,-688" />
+
+<item itemtype="Connector" uid="Connector-128" startpinid="And Gate-112-out" endpinid="Or Gate-130-in1" pointList="72,-540,104,-540,104,-516,144,-516" />
+
+<item itemtype="Connector" uid="Connector-129" startpinid="And Gate-112-in0" endpinid="Node-94-1" pointList="40,-548,-128,-548,-128,-708" />
+
+<item itemtype="Connector" uid="Connector-130" startpinid="Node-111-1" endpinid="Node-89-0" pointList="248,-584,248,-560,28,-560" />
+
+<item itemtype="Connector" uid="Connector-131" startpinid="Node-103-2" endpinid="Buffer-115-in0" pointList="184,-716,204,-716" />
+
+<item itemtype="Connector" uid="Connector-132" startpinid="Node-103-1" endpinid="And Gate-121-in0" pointList="184,-716,184,-644,256,-644" />
+
+<item itemtype="Connector" uid="Connector-133" startpinid="And Gate-104-in1" endpinid="Node-102-1" pointList="40,-444,-152,-444,-152,-588" />
+
+<item itemtype="Connector" uid="Connector-134" startpinid="Led-87-rPin" endpinid="Ground-117-Gnd" pointList="448,-604,456,-604" />
+
+<item itemtype="Connector" uid="Connector-135" startpinid="Resistor-120-rPin" endpinid="Led-100-lPin" pointList="412,-704,484,-704,484,-508" />
+
+<item itemtype="Connector" uid="Connector-136" startpinid="Buffer-133-in0" endpinid="Node-127-1" pointList="-8,-496,-136,-496,-136,-588" />
+
+<item itemtype="Connector" uid="Connector-137" startpinid="Node-118-1" endpinid="And Gate-125-in1" pointList="96,-672,96,-580,192,-580" />
+
+<item itemtype="Connector" uid="Connector-138" startpinid="Buffer-105-out" endpinid="And Gate-101-in2" pointList="24,-484,40,-484,40,-488" />
+
+<item itemtype="Connector" uid="Connector-139" startpinid="Node-127-2" endpinid="Node-116-0" pointList="-136,-588,-144,-588" />
+
+<item itemtype="Connector" uid="Connector-140" startpinid="Node-116-2" endpinid="Node-102-0" pointList="-144,-588,-152,-588" />
+
+<item itemtype="Connector" uid="Connector-141" startpinid="And Gate-101-in0" endpinid="Node-132-1" pointList="40,-504,-112,-504,-112,-708" />
+
+<item itemtype="Connector" uid="Connector-142" startpinid="Node-110-2" endpinid="Node-132-0" pointList="-96,-708,-112,-708" />
+
+<item itemtype="Connector" uid="Connector-143" startpinid="Buffer-105-in0" endpinid="Node-98-1" pointList="-8,-484,-20,-484,-20,-560" />
+
+<item itemtype="Connector" uid="Connector-144" startpinid="Node-95-2" endpinid="Node-118-0" pointList="84,-672,96,-672" />
+
+<item itemtype="Connector" uid="Connector-145" startpinid="Node-132-2" endpinid="Node-94-0" pointList="-112,-708,-128,-708" />
+
+<item itemtype="Connector" uid="Connector-147" startpinid="Node-89-2" endpinid="Node-122-0" pointList="28,-560,-8,-560" />
+
+<item itemtype="Connector" uid="Connector-148" startpinid="And Gate-125-out" endpinid="Node-111-0" pointList="224,-584,248,-584" />
+
+<item itemtype="Connector" uid="Connector-149" startpinid="Buffer-96-in0" endpinid="Node-127-0" pointList="-68,-588,-136,-588" />
+
+<item itemtype="Connector" uid="Connector-150" startpinid="Node-122-2" endpinid="Node-98-0" pointList="-8,-560,-20,-560" />
+
+<item itemtype="Connector" uid="Connector-152" startpinid="Buffer-139-in0" endpinid="Node-142-1" pointList="-8,-376,-144,-376,-144,-708" />
+
+<item itemtype="Connector" uid="Connector-153" startpinid="Node-94-2" endpinid="Node-142-0" pointList="-128,-708,-144,-708" />
+
+<item itemtype="Connector" uid="Connector-155" startpinid="And Gate-135-in1" endpinid="Node-143-1" pointList="36,-364,-160,-364,-160,-664" />
+
+<item itemtype="Connector" uid="Connector-156" startpinid="Node-102-2" endpinid="Node-143-0" pointList="-152,-588,-152,-664,-160,-664" />
+
+<item itemtype="Connector" uid="Connector-158" startpinid="Buffer-139-out" endpinid="And Gate-135-in0" pointList="24,-376,36,-376,36,-372" />
+
+<item itemtype="Connector" uid="Connector-159" startpinid="And Gate-135-in2" endpinid="Node-144-1" pointList="36,-356,-84,-356,-84,-804" />
+
+<item itemtype="Connector" uid="Connector-161" startpinid="Node-144-2" endpinid="Resistor-93-rPin" pointList="-84,-804,344,-804,344,-584,308,-584" />
+
+<item itemtype="Connector" uid="Connector-162" startpinid="And Gate-136-in0" endpinid="Node-145-1" pointList="36,-332,-160,-332,-160,-708" />
+
+<item itemtype="Connector" uid="Connector-165" startpinid="And Gate-136-in1" endpinid="Buffer-141-out" pointList="36,-324,24,-324" />
+
+<item itemtype="Connector" uid="Connector-166" startpinid="Buffer-141-in0" endpinid="Node-146-1" pointList="-8,-324,-168,-324,-168,-664" />
+
+<item itemtype="Connector" uid="Connector-167" startpinid="Node-143-2" endpinid="Node-146-0" pointList="-160,-664,-168,-664" />
+
+<item itemtype="Connector" uid="Connector-169" startpinid="And Gate-136-in2" endpinid="Node-147-1" pointList="36,-316,-128,-316,-128,-804" />
+
+<item itemtype="Connector" uid="Connector-172" startpinid="And Gate-138-in0" endpinid="Node-148-1" pointList="36,-300,-152,-300,-152,-708" />
+
+<item itemtype="Connector" uid="Connector-173" startpinid="Node-142-2" endpinid="Node-148-0" pointList="-144,-708,-152,-708" />
+
+<item itemtype="Connector" uid="Connector-174" startpinid="Node-148-2" endpinid="Node-145-0" pointList="-152,-708,-160,-708" />
+
+<item itemtype="Connector" uid="Connector-176" startpinid="And Gate-138-in1" endpinid="Node-149-1" pointList="36,-292,-176,-292,-176,-664" />
+
+<item itemtype="Connector" uid="Connector-177" startpinid="Node-146-2" endpinid="Node-149-0" pointList="-168,-664,-176,-664" />
+
+<item itemtype="Connector" uid="Connector-179" startpinid="And Gate-138-in2" endpinid="Buffer-140-out" pointList="36,-284,24,-284" />
+
+<item itemtype="Connector" uid="Connector-180" startpinid="Buffer-140-in0" endpinid="Node-150-1" pointList="-8,-284,-108,-284,-108,-804" />
+
+<item itemtype="Connector" uid="Connector-181" startpinid="Node-147-2" endpinid="Node-150-0" pointList="-128,-804,-108,-804" />
+
+<item itemtype="Connector" uid="Connector-182" startpinid="Node-150-2" endpinid="Node-144-0" pointList="-108,-804,-84,-804" />
+
+<item itemtype="Connector" uid="Connector-184" startpinid="Node-145-2" endpinid="Node-151-0" pointList="-160,-708,-176,-708" />
+
+<item itemtype="Connector" uid="Connector-185" startpinid="Node-151-2" endpinid="Fixed Voltage-91-outnod" pointList="-176,-708,-192,-708" />
+
+<item itemtype="Connector" uid="Connector-187" startpinid="Node-149-2" endpinid="Node-152-0" pointList="-176,-664,-184,-664" />
+
+<item itemtype="Connector" uid="Connector-188" startpinid="Node-152-2" endpinid="Fixed Voltage-128-outnod" pointList="-184,-664,-192,-664" />
+
+<item itemtype="Connector" uid="Connector-189" startpinid="And Gate-137-in2" endpinid="Node-153-1" pointList="36,-252,-140,-252,-140,-804" />
+
+<item itemtype="Connector" uid="Connector-190" startpinid="Led-87-lPin" endpinid="Node-153-0" pointList="416,-604,-140,-604,-140,-804" />
+
+<item itemtype="Connector" uid="Connector-191" startpinid="Node-153-2" endpinid="Node-147-0" pointList="-140,-804,-128,-804" />
+
+<item itemtype="Connector" uid="Connector-192" startpinid="And Gate-135-out" endpinid="Or Gate-154-in0" pointList="68,-364,116,-364,116,-328" />
+
+<item itemtype="Connector" uid="Connector-193" startpinid="And Gate-136-out" endpinid="Or Gate-154-in1" pointList="68,-324,68,-320,116,-320" />
+
+<item itemtype="Connector" uid="Connector-194" startpinid="And Gate-138-out" endpinid="Or Gate-154-in2" pointList="68,-292,104,-292,104,-312,116,-312" />
+
+<item itemtype="Connector" uid="Connector-195" startpinid="And Gate-137-out" endpinid="Or Gate-154-in3" pointList="68,-260,116,-260,116,-304" />
+
+<item itemtype="Connector" uid="Connector-186" startpinid="And Gate-137-in1" endpinid="Node-152-1" pointList="36,-260,-184,-260,-184,-664" />
+
+<item itemtype="Connector" uid="Connector-183" startpinid="And Gate-137-in0" endpinid="Node-151-1" pointList="36,-268,-176,-268,-176,-708" />
+
+<item itemtype="Connector" uid="Connector-204" startpinid="Led-156-rPin" endpinid="Ground-160-Gnd" pointList="388,-604,412,-604,412,-576" />
+
+<item itemtype="Connector" uid="Connector-205" startpinid="Or Gate-154-out" endpinid="Resistor-161-lPin" pointList="148,-316,180,-316" />
+
+<item itemtype="Connector" uid="Connector-211" startpinid="Resistor-106-rPin" endpinid="Led-129-lPin" pointList="228,-512,420,-512" />
+
+<item itemtype="Connector" uid="Connector-212" startpinid="Or Gate-108-out" endpinid="Resistor-120-lPin" pointList="336,-656,372,-656,372,-704,380,-704" />
+
+<item itemtype="Connector" uid="Connector-213" startpinid="Resistor-161-rPin" endpinid="Led-156-lPin" pointList="212,-316,356,-316,356,-604" />
+
+</circuit>
